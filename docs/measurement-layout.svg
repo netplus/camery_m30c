@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680">
+<title>M30C 双耳转接圈测量布局 Rev A</title><desc>非比例示意，所有数据待补充；上置环和下置喇叭</desc>
+<defs>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#355b7d"/></marker>
+<mask id="ring"><rect width="1000" height="680" fill="black"/><circle cx="265" cy="269" r="125" fill="white"/><rect x="77" y="247" width="376" height="44" rx="22" fill="white"/><circle cx="265" cy="269" r="94" fill="black"/><g fill="black"><circle cx="374" cy="269" r="6"/><circle cx="265" cy="160" r="6"/><circle cx="156" cy="269" r="6"/><circle cx="265" cy="378" r="6"/><circle cx="99" cy="269" r="8"/><circle cx="431" cy="269" r="8"/></g></mask>
+</defs>
+<rect width="1000" height="680" fill="#fff"/>
+<g font-family="sans-serif" fill="#20354b"><text x="30" y="37" font-size="25" font-weight="bold">M30C 双耳转接圈｜测量布局 Rev A</text><text x="30" y="65" font-size="15" fill="#a53e24">数据待补充 · 非比例 · 禁止加工 / NOT FOR MANUFACTURE</text>
+<text x="30" y="105" font-size="19" font-weight="bold">01 俯视｜六孔共线关系</text>
+<text x="520" y="105" font-size="19" font-weight="bold">02 X–Z 剖面｜上置圈、下置喇叭</text></g>
+<path d="M500 90 V615" stroke="#d0d7dd"/>
+<rect width="1000" height="680" fill="#78add6" mask="url(#ring)"/>
+<g stroke="#244d6b" stroke-width="1.5" fill="none"><circle cx="265" cy="269" r="94"/><circle cx="265" cy="269" r="125" stroke-dasharray="4 4"/><circle cx="265" cy="269" r="109" stroke-dasharray="3 5"/></g>
+<g stroke="#657989" stroke-dasharray="7 4"><path d="M58 269 H478 M265 124 V412"/></g>
+<g font-family="sans-serif" font-size="14" fill="#20354b">
+<text x="78" y="240">E-L</text><text x="415" y="240">E-R</text><text x="135" y="253">H3</text><text x="360" y="253">H1</text><text x="275" y="158">H2</text><text x="275" y="382">H4</text><text x="273" y="286">O</text><text x="470" y="285">+X</text><text x="275" y="132">+Y</text>
+<text x="195" y="308">S04 禁压区</text><text x="188" y="328">D02 内孔避空</text>
+</g>
+<g stroke="#355b7d" fill="none" stroke-width="1.3" marker-start="url(#ar)" marker-end="url(#ar)"><path d="M99 432 H431"/><path d="M156 405 H374"/><path d="M405 160 V378"/><path d="M171 350 H359"/></g>
+<g stroke="#94a8b7" stroke-width="1"><path d="M99 289 V438 M431 289 V438 M156 277 V411 M374 277 V411 M275 160 H411 M275 378 H411"/></g>
+<g font-family="sans-serif" font-size="14" fill="#20354b"><text x="181" y="399">S02X</text><text x="415" y="354" transform="rotate(-90 415 354)">S02Y</text><text x="177" y="452">V01 原车两孔距 L</text><text x="40" y="480">S01 法兰外径；S03 四孔孔径/孔型</text><text x="40" y="502">S05 承压内外边界；S06 四处法兰厚度</text><text x="40" y="524">V01 ex/ey；V06 开口/承压轮廓</text><text x="40" y="546">D01 外径、D02 内径、D05 耳部轮廓待设计</text></g>
+<g stroke="#7a8591" fill="#e2e8ee"><rect x="550" y="295" width="82" height="38" rx="3"/><rect x="868" y="295" width="82" height="38" rx="3"/></g>
+<g fill="#78add6" stroke="#244d6b" stroke-width="1.5"><rect x="566" y="273" width="125" height="22"/><rect x="809" y="273" width="125" height="22"/></g>
+<g fill="#efc36f" stroke="#ae8145"><rect x="628" y="295" width="63" height="5"/><rect x="809" y="295" width="63" height="5"/></g>
+<g fill="#a5aab0" stroke="#575f68" stroke-width="1.5"><rect x="619" y="300" width="72" height="13"/><rect x="809" y="300" width="72" height="13"/><path d="M640 313 L694 407 H806 L860 313 H846 L796 393 H704 L654 313 Z"/><rect x="695" y="407" width="110" height="57" rx="6"/></g>
+<g fill="#8f99a4" stroke="#525e69"><path d="M655 313 Q750 374 845 313" fill="none" stroke-width="6"/><rect x="737" y="251" width="26" height="94" rx="13"/></g>
+<g stroke="#354b61" fill="#627487"><rect x="580" y="261" width="22" height="12" rx="2"/><rect x="588" y="273" width="6" height="45"/><rect x="898" y="261" width="22" height="12" rx="2"/><rect x="906" y="273" width="6" height="45"/><rect x="650" y="263" width="18" height="10" rx="2"/><rect x="656" y="273" width="6" height="47"/><rect x="832" y="263" width="18" height="10" rx="2"/><rect x="838" y="273" width="6" height="47"/></g>
+<path d="M535 217 H965 M535 505 H965" stroke="#9b6b50" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M530 295 H970 M616 300 H884" stroke="#355b7d" stroke-dasharray="4 4"/>
+<g stroke="#355b7d" fill="none" stroke-width="1.2" marker-start="url(#ar)" marker-end="url(#ar)"><path d="M548 217 V295"/><path d="M548 295 V505"/><path d="M708 251 V300"/><path d="M902 300 V464"/><path d="M947 273 V295"/></g>
+<g font-family="sans-serif" fill="#20354b" font-size="13"><text x="555" y="247">V05</text><text x="555" y="408">V04</text><text x="712" y="252">S07</text><text x="909" y="401">S08</text><text x="930" y="263">D03</text><text x="538" y="289">B</text><text x="883" y="315">A</text><text x="642" y="208">原车网罩/加强筋下边界</text><text x="660" y="523">下方障碍边界（示意）</text><text x="633" y="553">S09 后部截面轮廓、S10 插头/线缆</text><text x="538" y="575">V02 两支座高差；V03 原装螺丝；D07 垫片可选</text></g>
+<g font-family="sans-serif" font-size="14"><rect x="40" y="600" width="18" height="14" fill="#78add6"/><text x="67" y="612" fill="#20354b">转接圈</text><rect x="157" y="600" width="18" height="14" fill="#a5aab0"/><text x="184" y="612" fill="#20354b">M30C 简化包络</text><rect x="334" y="600" width="18" height="14" fill="#efc36f"/><text x="361" y="612" fill="#20354b">可选垫片</text><rect x="490" y="600" width="18" height="14" fill="#e2e8ee"/><text x="517" y="612" fill="#20354b">原车支座</text><text x="40" y="649" fill="#a53e24">S=喇叭实测 · V=车辆实测 · D=待设计；详见 measurement.md 和填写表。不得从图上量取数值。</text></g>
+</svg>
