@@ -1,6 +1,6 @@
 # 九代凯美瑞 M30C 双耳转接圈
 
-**项目状态：数据待补充（MEASUREMENT_PENDING）｜Rev A｜2026-12-09**
+**项目状态：数据待补充（MEASUREMENT_PENDING）｜Rev A.1｜2026-12-12**
 
 **最终目标：** 设计一套适配九代凯美瑞原仪表台安装位与 RS Audio Neo M30C 的转接圈，形成经过实物验证、能够交付 CNC 加工的完整图纸和三维模型。
 
@@ -12,6 +12,7 @@
 
 - 定制圆环位于上方，M30C 位于下方，通过四颗螺丝连接。
 - 圆环外缘有两个对向外伸耳朵，各有一个原车固定孔，使用原装螺丝固定于仪表台原支座。
+- 2026-12-12：耳部改为原车风格的宽根渐缩双耳，整体近似梭形（圆环两侧宽根斜边过渡、外端圆弧收口）；不再采用窄条胶囊形耳朵。具体轮廓与尺寸待实物标定。
 - 喇叭侧四孔均布，每隔 90°；其中左右两孔与两个耳孔中心共线，且直线经过圆心。
 - 喇叭侧孔与车侧孔是两组独立孔，共六孔。
 - 内孔必须避开振膜、悬边、高音等禁压区域；承压仅作用在固定法兰。
@@ -23,10 +24,11 @@
 |---|---|
 | [docs/design.md](docs/design.md) | 结构、约束、参数映射与设计决策 |
 | [docs/measurement.md](docs/measurement.md) | 实物测量说明、基准和照片清单 |
-| [docs/measurement-layout.svg](docs/measurement-layout.svg) | 可直接查看/打印的六孔测量示意 |
+| [docs/measurement-layout.svg](docs/measurement-layout.svg) | 更新后的六孔测量示意 |
+| [docs/ear-profile.svg](docs/ear-profile.svg) | 宽根双耳新旧轮廓对比及待标定参数 |
 | [measurements/template.csv](measurements/template.csv) | 现场测量填写表，S/V/D 数据全部留空 |
 | [measurements/template.json](measurements/template.json) | 机器可读模板，数值均为 null |
-| [cad/M30C_adapter_parametric.scad](cad/M30C_adapter_parametric.scad) | Rev A 示意参数模型，禁止加工输出 |
+| [cad/M30C_adapter_parametric.scad](cad/M30C_adapter_parametric.scad) | Rev A.1 宽根双耳示意参数模型，禁止加工输出 |
 | [docs/release-checklist.md](docs/release-checklist.md) | CNC 发布条件与最终交付要求 |
 | [AGENTS.md](AGENTS.md) | 后续协作和数据治理约定 |
 
@@ -35,7 +37,7 @@
 | 阶段 | 状态 | 完成条件 |
 |---|---|---|
 | 结构方案 | 已确认 | 上置圈/下置 M30C、双耳六孔共线关系 |
-| Rev A 示意模型、待测项目 | 已完成（非加工） | 能明确说明布局、基准、测量方法 |
+| Rev A.1 示意模型、待测项目 | 已更新（非加工） | 已按新附件调整耳部外形；实际边界待测 |
 | 实物测量 | **数据待补充** | S 组喇叭与 V 组原车完整数据、照片及实际安装位置 |
 | 标定及详细设计 | 未开始 | D 组尺寸、材料、公差、紧固、干涉及强度复核 |
 | 样件与装车验证 | 未开始 | 无干涉/异响/松动，原装螺丝可靠夹紧，安全审查 |
@@ -48,5 +50,7 @@
 原厂产品页：https://rsaudio.de/produkt/rs-neo-30c/
 
 2026-12-08 会话资料检索未获得该型号可核实的完整机械尺寸图；官网 Neo 系列规格书中其他型号（如 M70）的尺寸不得代用。原会话曾生成七页 PDF、交互 HTML 和 ZIP 测量资料包；仓库中的文本、示意图与参数模型以本工程维护版本为准，原会话二进制附件另存，未把其当作已发布加工资料。
+
+2026-12-12 新附件仅用于耳部形态参考，图示数字及原件卡扣均不直接移植；详见 [参考图解读](docs/reference-artifacts.md#2026-12-12-耳部造型参考)。原 Rev A PDF/HTML/ZIP 为历史版本，耳部轮廓以本仓库 Rev A.1 为准。
 
 本项目在 CNC_RELEASED 前，禁止将任何 CAD、SVG、尺寸表或示意图交付为加工依据。

@@ -1,6 +1,6 @@
 /*
- M30C 双耳转接圈 / Rev A - 仅供示意，数据待补充。
- 单位 mm，+Z 为出声方向。源自会话 Rev A 参数模型。
+ M30C 双耳转接圈 / Rev A.1 - 仅供示意，数据待补充。
+ 单位 mm，+Z 为出声方向。2026-12-12 按参考图改为宽根渐缩双耳；不复制卡扣及参考图尺寸。
  所有 DEMO_* 都是占位几何数值，不是 M30C 实测或推荐加工尺寸。
  F5 预览；当前禁止实体导出。待 G1/G2 评审后另行修订发布守卫。
  只支持共面平板双耳、车侧孔线通过喇叭圆心的方案。
@@ -30,8 +30,8 @@ D01_RingOuter = undef;
 D02_RingInner = undef;
 D03_RingThickness = undef;
 D04_SpeakerHole = undef; // 通孔占位；紧固方式未定
-D05_EarWidth = undef;
-D05_EarRootOverlap = undef;
+D05_EarTipRadiusLeft = undef; // 端圆与耳孔同心，实际轮廓待标定
+D05_EarTipRadiusRight = undef;
 D06_VehicleHole = undef;
 D07_GasketCompressed = undef;
 
@@ -41,7 +41,7 @@ DEMO_S04=78; DEMO_S05_IN=78; DEMO_S05_OUT=100;
 DEMO_S06=2.6; DEMO_S07=10.1; DEMO_S08=45;
 DEMO_V01=136;
 DEMO_D01=102; DEMO_D02=80; DEMO_D03=4; DEMO_D04=3.8;
-DEMO_D05=19; DEMO_D05_OVERLAP=7; DEMO_D06=5.4; DEMO_D07=1.1;
+DEMO_D05_TIP_L=9.5; DEMO_D05_TIP_R=9.5; DEMO_D06=5.4; DEMO_D07=1.1;
 
 function value(actual,demo)=preview_demo ? demo : actual;
 function complete(values)=len([for(v=values) if(is_undef(v)) 1])==0;
@@ -53,7 +53,7 @@ assert(preview_demo || complete([
  S04_FrontKeepout,S05_LandInner,S05_LandOuter,S06_FlangeThickness,
  S07_FrontHeight,S08_BackDepth,V01_MountSpan,V01_OffsetX,V01_OffsetY,
  V02_SupportHeightDiff,D01_RingOuter,D02_RingInner,D03_RingThickness,
- D04_SpeakerHole,D05_EarWidth,D05_EarRootOverlap,D06_VehicleHole,
+ D04_SpeakerHole,D05_EarTipRadiusLeft,D05_EarTipRadiusRight,D06_VehicleHole,
  D07_GasketCompressed]),"Missing measured or designed parameters.");
 assert(preview_demo || V02_SupportHeightDiff==0,"Non-coplanar supports require redesign.");
 assert(preview_demo || V01_OffsetY==0,"Offset hole line requires redesign.");
@@ -68,17 +68,20 @@ front=value(S07_FrontHeight,DEMO_S07); back=value(S08_BackDepth,DEMO_S08);
 span=value(V01_MountSpan,DEMO_V01); ex=value(V01_OffsetX,0);
 ro=value(D01_RingOuter,DEMO_D01)/2; ri=value(D02_RingInner,DEMO_D02)/2;
 t=value(D03_RingThickness,DEMO_D03); dh=value(D04_SpeakerHole,DEMO_D04);
-ew=value(D05_EarWidth,DEMO_D05); overlap=value(D05_EarRootOverlap,DEMO_D05_OVERLAP);
+tip_l=value(D05_EarTipRadiusLeft,DEMO_D05_TIP_L);
+tip_r=value(D05_EarTipRadiusRight,DEMO_D05_TIP_R);
 eh=value(D06_VehicleHole,DEMO_D06); g=value(D07_GasketCompressed,DEMO_D07);
 ears=[-span/2-ex,span/2-ex];
 holes=[[px/2,0],[0,py/2],[-px/2,0],[0,-py/2]];
 
-assert(ro>ri && ri>0 && t>0 && dh>0 && eh>0 && ew>eh && overlap>0 && overlap<ro && g>=0,
+assert(ro>ri && ri>0 && t>0 && dh>0 && eh>0 && tip_l>eh/2 && tip_r>eh/2 && tip_l<ro && tip_r<ro && g>=0,
  "Invalid basic geometry.");
 assert(2*ri>=max(keepout,land_i),"Inner opening interferes with front keepout.");
 assert(max(ri,land_i/2)<min(ro,land_o/2),"No radial bearing contact.");
 assert(min(px,py)/2-dh/2>ri && max(px,py)/2+dh/2<ro,"Speaker holes cross ring edge.");
 assert(ears[0]<-ro && ears[1]>ro,"Ear centers must lie outside ring.");
+assert(abs(ears[0])>abs(ro-tip_l) && abs(ears[1])>abs(ro-tip_r),"No valid external tangents.");
+assert(abs(ears[0])>ri+eh/2 && abs(ears[1])>ri+eh/2,"Ear hole intersects central opening.");
 assert(min(abs(ears[0]),abs(ears[1]))-px/2>(dh+eh)/2,"Ear and speaker holes overlap.");
 
 module fourholes(d,h,z=0){
@@ -87,16 +90,18 @@ module fourholes(d,h,z=0){
 module annulus(outer,inner,h){
  difference(){cylinder(r=outer,h=h);translate([0,0,-.2])cylinder(r=inner,h=h+.4);}
 }
-module tab(x){
- s=x<0?-1:1;
+// Wide-root tapered shoulders: common external tangent lines between the
+// central outer disk and rounded ear end. Each end has its own radius.
+// The inner cutout is subtracted AFTER the hull (one continuous plate).
+module wide_ear(x,r_tip){
  hull(){
-  translate([s*(ro-overlap),0,0]) cylinder(r=ew/2,h=t);
-  translate([x,0,0]) cylinder(r=ew/2,h=t);
+  cylinder(r=ro,h=t);
+  translate([x,0,0]) cylinder(r=r_tip,h=t);
  }
 }
 module adapter(){
  difference(){
-  union(){cylinder(r=ro,h=t);for(x=ears)tab(x);}
+  union(){wide_ear(ears[0],tip_l);wide_ear(ears[1],tip_r);}
   translate([0,0,-.5])cylinder(r=ri,h=t+1);
   fourholes(dh,t+1,-.5);
   for(x=ears)translate([x,0,-.5])cylinder(d=eh,h=t+1);
