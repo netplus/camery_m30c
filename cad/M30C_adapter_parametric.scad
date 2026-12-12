@@ -7,8 +7,8 @@
 */
 $fn=180;
 assert($preview, "MEASUREMENT_PENDING: preview only; manufacturing/export prohibited.");
-ring_od=89;
-ring_id=75;
+ring_od=88.7; // user-selected nominal trial OD; no extra oversizing
+ring_id=75; // provisional; pending front-side keepout measurement
 pcd_x=82.5;
 pcd_y=82.5; // assumed equal to X; verify separately
 speaker_hole=3; // trial, actual fastening pending

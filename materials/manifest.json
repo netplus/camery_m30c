@@ -1,0 +1,95 @@
+{
+  "description": "All distinct source and generated artifacts recovered from this conversation as of 2026-12-12. Original file bytes preserved. Historical drafts and generated guide are not manufacturing data. Three .jpg filenames actually contain WebP data; names preserved.",
+  "files": [
+    {
+      "path": "materials/reference/image(1).webp",
+      "bytes": 153540,
+      "sha256": "959af9b2ea9029b6ca9633bb6033361480c92e67e76471b1c4a5a435a0869937",
+      "kind": "user_original"
+    },
+    {
+      "path": "materials/reference/image(2).webp",
+      "bytes": 34540,
+      "sha256": "8a31aa2eb813c136994a0bb9a61454e08984895e1696244c82e23736f27f90ac",
+      "kind": "user_original"
+    },
+    {
+      "path": "materials/measurements/1000013756.jpg",
+      "bytes": 158876,
+      "sha256": "e20a416bdfc56205a7d90b54bc81d2f4b4413efba403bb087f876037899250d2",
+      "kind": "user_original"
+    },
+    {
+      "path": "materials/measurements/1000013757.jpg",
+      "bytes": 247692,
+      "sha256": "2ce4edca3b6aaa11d4f4e2263df6c62ab099bbdefa2f93a99a59141e6b151510",
+      "kind": "user_original"
+    },
+    {
+      "path": "materials/measurements/1000013758.jpg",
+      "bytes": 283000,
+      "sha256": "b4139f8a120b11f4db4bc4864f092437d2018e12cb436ac4ac5470ba2602c1e4",
+      "kind": "user_original"
+    },
+    {
+      "path": "materials/measurements/f8f5e75d8320f7ee5694a9ce7fcfaf0c.jpg",
+      "bytes": 369546,
+      "sha256": "c89f970e0fa9de158bae723f6ab637c0b79e06c6101b4b6f53b3f78e783450f2",
+      "kind": "user_original"
+    },
+    {
+      "path": "materials/history/rev-a/M30C_interactive_model.html",
+      "bytes": 670359,
+      "sha256": "a3ce726097dbc8bd23b16e7472297d78934769c6578b7d6044e0d3275ca8bd3a",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/history/rev-a/M30C_measurement_model_RevA.pdf",
+      "bytes": 283611,
+      "sha256": "075c62fe7017c44bb611ebf019fc64dc0e2835fc309dc61dedc86bae6bace971",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/history/rev-a/M30C_model_and_measurements_RevA.zip",
+      "bytes": 1045225,
+      "sha256": "4d7ee214037d5f051c324db9a4fe70549e858cc0760abcab2353f58d60b38bd2",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/history/rev-a/M30C_overview_RevA.png",
+      "bytes": 218572,
+      "sha256": "9aa65b350a377c51546f911fa3f31fd31a95d003820c07e6512badbde64dd093",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/history/rev-a/M30C_ring_parameters_RevA.png",
+      "bytes": 212684,
+      "sha256": "5d0021ab25f11f1c4bf3eadb78dce419af22d80a6f59cd427c0fe9b36a0dbf68",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/history/rev-a3/M30C_Rev_A3_outline_draft_initial.png",
+      "bytes": 110043,
+      "sha256": "7070792313040622d454e0a77df60cc0da5aa2b1051b943ad6512afca938430a",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/history/rev-a3/M30C_Rev_A3_outline_draft.png",
+      "bytes": 114666,
+      "sha256": "d03b08de12e4c890a4d9a4ff6fba744e954d0cf5ba4e09705dd4f2f2707ed6b8",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/history/rev-a3/M30C_Rev_A3_outline_draft.svg",
+      "bytes": 3499,
+      "sha256": "baca12021107143cb4820475b03be1c9b1e8fd479a7fde043d8ce8c1264390c0",
+      "kind": "historical_generated"
+    },
+    {
+      "path": "materials/guides/音箱内径测量标注指南.png",
+      "bytes": 2997179,
+      "sha256": "82f1b3c5bdf956ac39f3ad142de9e37fb7e617040b238fa6b1a597e5687b1bbd",
+      "kind": "generated_guide"
+    }
+  ]
+}

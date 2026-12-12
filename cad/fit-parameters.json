@@ -10,11 +10,12 @@
     "material_family": "aluminum alloy",
     "alloy_grade": null,
     "temper": null,
-    "finish": null
+    "finish": null,
+    "ring_outer_diameter_mm": 88.7
   },
   "trial": {
     "overall_length_mm": 124,
-    "ring_outer_diameter_mm": 89,
+    "ring_outer_diameter_mm": 88.7,
     "ring_inner_diameter_mm": 75,
     "pcd_x_mm": 82.5,
     "pcd_y_mm": 82.5,
@@ -33,10 +34,15 @@
     "A/B actual orientation unknown",
     "offsets zero for preview only",
     "second opposing speaker hole span not verified",
-    "ring inner/outer diameters rounded from preliminary photo reads",
+    "outer diameter 88.7 selected by user; inner diameter 75 provisional pending front-side keepout measurement",
     "slot lengths are proposals not approved manufacturing sizes",
     "speaker hole machining diameter depends on fastener type",
     "coplanar uniform plate preview; vehicle support geometry unverified"
   ],
-  "source": "measurements/records/2026-12-12-preliminary.md"
+  "source": "measurements/records/2026-12-12-preliminary.md",
+  "pending_measurement": {
+    "front_keepout_diameter_mm": null,
+    "ring_inner_diameter_status": "provisional_75_mm_pending_front_measurement",
+    "m30c_flange_outer_diameter_photo_read_mm": 88.7
+  }
 }
