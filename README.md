@@ -33,6 +33,10 @@
 | [docs/release-checklist.md](docs/release-checklist.md) | CNC 发布条件与最终交付要求 |
 | [AGENTS.md](AGENTS.md) | 后续协作和数据治理约定 |
 
+## 最新测量进展
+
+2026-12-12 已收到 M30C 初步照片读数与用户提供的原车卷尺读数。记录见 [实测数据与试配方案（待复核）](measurements/records/2026-12-12-preliminary.md)。当前造型仍为 Rev A.3；建议车侧两个孔改用 X 向腰形孔，保留各自原始孔宽，整体长度以 125 mm 为目标，中心距暂按 104 mm。腰形孔长度及端部尺寸属于未定稿试配建议，待确认与验证后再修改参数模型。正式实测模板仍保持空白；状态仍为 MEASUREMENT_PENDING。
+
 ## 阶段与验收
 
 | 阶段 | 状态 | 完成条件 |
