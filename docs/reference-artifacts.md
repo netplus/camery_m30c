@@ -31,11 +31,11 @@ Rev A.1 未复制图中下侧卡扣及凸筋。参考图原件未上传公开仓
 
 ## Rev A.3 造型确认
 
-用户通过橙色标注明确凹处理位置为左上、左下、右上、右下四条斜肩边，并确认修订后的草案造型。保存已确认的 SVG 草案为 [ear-profile.svg](ear-profile.svg)，原会话 PNG、PDF、HTML/ZIP 不作为当前设计源。造型已确认，尺寸未标定。Rev A.3 是当前唯一设计基线，状态 MEASUREMENT_PENDING。
+用户通过橙色标注明确凹处理位置为左上、左下、右上、右下四条斜肩边，并确认修订后的草案造型。当时确认的造型草案现归档于 [Rev A.3 历史图](history/ear-profile-rev-a3.svg)。该版及原会话 PNG、PDF、HTML/ZIP 均不作为当前设计源。
 
 ## Rev A.4 最新用户决定
 
-四条肩边不再凹入，厚度暂定3 mm，材料铝合金。Rev A.3 原确认图已归档至 [历史图](history/ear-profile-rev-a3.svg)，不再作为当前轮廓。当前 CAD 和图示按 Rev A.4 试配参数构造，未放行 CNC。
+当前设计为四条直斜肩，厚度暂定3 mm，材料铝合金。Rev A.3 原确认图已归档至 [历史图](history/ear-profile-rev-a3.svg)，不再作为当前轮廓。当前 CAD 和图示按 Rev A.4 试配参数构造，未放行 CNC。
 
 ## 原始素材统一归档（待补齐文件上传）
 

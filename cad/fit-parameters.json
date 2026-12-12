@@ -4,14 +4,14 @@
   "manufacturing_released": false,
   "units": "mm",
   "user_decisions": {
-    "shoulder_depth_mm": 0,
     "plate_thickness_mm": 3,
     "thickness_status": "provisional",
     "material_family": "aluminum alloy",
     "alloy_grade": null,
     "temper": null,
     "finish": null,
-    "ring_outer_diameter_mm": 88.7
+    "ring_outer_diameter_mm": 88.7,
+    "shoulder_profile": "straight_tangent"
   },
   "trial": {
     "overall_length_mm": 124,

@@ -1,6 +1,6 @@
 /*
  M30C / Rev A.4 — PRELIMINARY FIT PREVIEW ONLY
- User: straight tangent shoulders (no waist), tentative 3 mm, aluminum alloy.
+ User: straight tangent shoulders, tentative 3 mm, aluminum alloy.
  Values in this file are trial design inputs, NOT validated measurements.
  See fit-parameters.json. A on left is an unconfirmed illustration convention.
  Flat adapter only; no fictitious speaker/vehicle envelope is included.
