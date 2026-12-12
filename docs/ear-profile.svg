@@ -1,42 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540">
-<title>Rev A.1 宽根双耳造型与参数</title>
-<desc>示意对比：原窄条耳朵改为宽根渐缩斜边、圆头耳朵，六个孔不变，所有尺寸待补充。</desc>
-<defs>
-<marker id="dim" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#446785"/></marker>
-<g id="six" fill="white" stroke="#254963" stroke-width="1.6"><circle cx="-166" cy="0" r="8"/><circle cx="-109" cy="0" r="6"/><circle cx="0" cy="-109" r="6"/><circle cx="109" cy="0" r="6"/><circle cx="0" cy="109" r="6"/><circle cx="166" cy="0" r="8"/></g>
-</defs>
-<rect width="1000" height="540" fill="white"/>
-<g font-family="sans-serif" fill="#20354b">
-<text x="30" y="38" font-size="25" font-weight="bold">M30C｜双耳外形修订 Rev A.1</text>
-<text x="30" y="65" font-size="15" fill="#a53e24">仅示意 · 数据待补充 · 禁止按图取值及加工</text>
-<text x="38" y="103" font-size="18" font-weight="bold">原 Rev A：窄条外伸耳</text>
-<text x="518" y="103" font-size="18" font-weight="bold">新 Rev A.1：宽根渐缩耳</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680">
+<title>Rev A.2 宽根双耳浅内凹端</title><desc>两个方案六孔中心相同，新版最外端浅凹。所有数值待标定，禁止加工。</desc>
+<defs><g id="six" fill="white" stroke="#254963" stroke-width="1.6"><circle cx="-166" r="8"/><circle cx="-109" r="6"/><circle cy="-109" r="6"/><circle cx="109" r="6"/><circle cy="109" r="6"/><circle cx="166" r="8"/></g><marker id="ar" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7 Z" fill="#446785"/></marker></defs>
+<rect width="1000" height="680" fill="white"/>
+<g font-family="sans-serif" fill="#20354b"><text x="30" y="37" font-size="25" font-weight="bold">M30C｜耳端浅内凹圆弧 Rev A.2</text><text x="30" y="64" font-size="15" fill="#a53e24">非比例示意 · 数据待补充 · 禁止加工</text><text x="40" y="106" font-size="18" font-weight="bold">Rev A.1：凸圆端（历史）</text><text x="540" y="106" font-size="18" font-weight="bold">Rev A.2：浅内凹端（当前）</text></g>
+<g transform="translate(250 260)"><path d="M77.56 -98.03 L179.65 -17.25 A22 22 0 0 1 179.65 17.25 L77.56 98.03 A125 125 0 0 1 -77.56 98.03 L-179.65 17.25 A22 22 0 0 1 -179.65 -17.25 L-77.56 -98.03 A125 125 0 0 1 77.56 -98.03 Z" fill="#c8d1d9" stroke="#244d6b" stroke-width="1.7"/><circle r="125" fill="none" stroke="#446785" stroke-dasharray="4 4"/><circle r="94" fill="white" stroke="#244d6b" stroke-width="1.6"/><path d="M-200 0 H200 M0 -140 V140" stroke="#657989" stroke-dasharray="5 5"/><use href="#six"/></g>
+<g transform="translate(750 260)"><path d="M77.56 -98.03 L179.65 -17.25 A22 22 0 0 1 185.51 -10.17 A35 35 0 0 0 185.51 10.17 A22 22 0 0 1 179.65 17.25 L77.56 98.03 A125 125 0 0 1 -77.56 98.03 L-179.65 17.25 A22 22 0 0 1 -185.51 10.17 A35 35 0 0 0 -185.51 -10.17 A22 22 0 0 1 -179.65 -17.25 L-77.56 -98.03 A125 125 0 0 1 77.56 -98.03 Z" fill="#78add6" stroke="#244d6b" stroke-width="1.7"/><circle r="125" fill="none" stroke="#446785" stroke-dasharray="4 4"/><circle r="94" fill="white" stroke="#244d6b" stroke-width="1.6"/><path d="M-200 0 H200 M0 -140 V140" stroke="#657989" stroke-dasharray="5 5"/><use href="#six"/><circle cx="-166" r="27" fill="none" stroke="#bd6c37" stroke-dasharray="3 4"/><circle cx="166" r="27" fill="none" stroke="#bd6c37" stroke-dasharray="3 4"/></g>
+<path d="M500 95 V398" stroke="#d0d7dd"/>
+<g font-family="sans-serif" font-size="14" fill="#20354b"><text x="40" y="413">保留宽根斜肩及六孔；仅外端改形</text><text x="540" y="413">两处浅凹口沿 ±X 向圆心方向避让</text><text x="35" y="454" font-size="18" font-weight="bold">右耳端局部放大（左端镜像；实测后独立标定）</text></g>
+<g transform="translate(400 553) scale(3.4)">
+<path d="M-24 -25 L13.65 -17.25 A22 22 0 0 1 19.51 -10.17 A35 35 0 0 0 19.51 10.17 A22 22 0 0 1 13.65 17.25 L-24 25 Z" fill="#78add6" stroke="#244d6b" stroke-width=".5"/>
+<path d="M19.51 -10.17 A22 22 0 0 1 19.51 10.17" stroke="#b06a3b" fill="none" stroke-dasharray="1.5 1.5" stroke-width=".7"/>
+<circle r="8" fill="white" stroke="#254963" stroke-width=".5"/>
+<path d="M-18 0 H30" stroke="#446785" stroke-dasharray="1.6 1.6" stroke-width=".3"/>
 </g>
-<path d="M500 88 V473" stroke="#d0d7dd"/>
-<g transform="translate(250 265)">
-<rect x="-188" y="-22" width="376" height="44" rx="22" fill="#b9c8d4" stroke="#657989"/>
-<circle r="125" fill="#b9c8d4" stroke="#657989"/>
-<circle r="94" fill="white" stroke="#657989" stroke-width="1.5"/>
-<path d="M-205 0 H205 M0 -140 V140" stroke="#657989" stroke-dasharray="5 5"/>
-<use href="#six"/>
-</g>
-<g transform="translate(748 265)">
-<path d="M77.56 -98.03 L179.65 -17.25 A22 22 0 0 1 179.65 17.25 L77.56 98.03 A125 125 0 0 1 -77.56 98.03 L-179.65 17.25 A22 22 0 0 1 -179.65 -17.25 L-77.56 -98.03 A125 125 0 0 1 77.56 -98.03 Z" fill="#78add6" stroke="#244d6b" stroke-width="1.8"/>
-<circle r="125" fill="none" stroke="#446785" stroke-dasharray="4 4"/>
-<circle r="94" fill="white" stroke="#244d6b" stroke-width="1.6"/>
-<path d="M-205 0 H205 M0 -140 V140" stroke="#657989" stroke-dasharray="5 5"/>
-<use href="#six"/>
-<g fill="none" stroke="#446785" stroke-width="1.3"><path d="M-188 27 V170 M188 27 V170 M-166 15 V146 M166 15 V146"/><path d="M-188 165 H188 M-166 142 H166" marker-start="url(#dim)" marker-end="url(#dim)"/><path d="M114 -70 L138 -108 H190 M182 -3 L200 -42" /></g>
-<g fill="#20354b" font-family="sans-serif" font-size="13">
-<text x="-30" y="158">W 总长</text><text x="-23" y="135">L 孔距</text>
-<text x="92" y="-116">宽根斜肩</text><text x="158" y="-48">rR</text><text x="-192" y="-38">rL</text>
-<text x="-35" y="-9">内孔避空</text>
-</g>
-</g>
-<g font-family="sans-serif" font-size="14" fill="#20354b">
-<text x="38" y="410">窄根、窄条形耳部（历史方案）</text>
-<text x="38" y="434">保留四个内孔 + 两个外孔的布局</text>
-<text x="518" y="465">V01：L 原车孔距；V06：真实允许轮廓</text>
-<text x="518" y="487">D05：rL/rR、肩部过渡、W、耳部厚度待定</text>
-<text x="30" y="521" fill="#a53e24">圆环仍在上，M30C 在下；不复制参考图片下方卡扣；左右内外孔共线要求不变。</text></g>
+<g fill="none" stroke="#446785" stroke-width="1.4"><path d="M461.20 553 L530 500 H580"/><path d="M466.33 587.57 L530 598 H580"/><path d="M400 553 L535 650 H580"/></g>
+<g font-family="sans-serif" font-size="15" fill="#20354b"><text x="592" y="504">凹弧 R、凹深 h：均待设计</text><text x="592" y="602">交界处后续圆滑过渡</text><text x="592" y="653">耳孔保持闭合；承压面与净壁厚待核验</text><text x="592" y="535" font-size="13" fill="#a53e24">虚线为未切除的原凸圆端</text></g>
 </svg>
