@@ -1,0 +1,271 @@
+{
+  "delivery_id": "Rev_A5_D1",
+  "geometry_revision": "Rev A.5",
+  "date": "2026-12-13",
+  "status": "WORKING_DESIGN_DELIVERY",
+  "manufacturing_released": false,
+  "units": "mm",
+  "change": "Four speaker round holes become true arcuate slots of width 3 mm with centerline arc extension 0.5 mm per side. Other nominal dimensions retained.",
+  "source_parameter_sha256": "ce0b67830d13b464700f2fb1f585856fba9ab9baae6c18be1ac29743e88b7c14",
+  "independent_step_comparison": {
+    "method": "Independent Boolean comparison of exported and reimported A4/A5 STEP solids",
+    "units": "mm",
+    "a5_valid": true,
+    "a5_solid_count": 1,
+    "a5_bounds_mm": [
+      124.0,
+      88.69999999999996,
+      3.0
+    ],
+    "a4_volume_mm3": 7526.006960194129,
+    "a5_volume_mm3": 7490.00696019415,
+    "direct_volume_difference_mm3": 35.99999999997817,
+    "new_material_added_mm3": 0.0,
+    "boolean_removed_volume_mm3": 35.99998952861297,
+    "boolean_integration_difference_from_expected_mm3": -1.0471387028587742e-05,
+    "boolean_volume_comparison_numeric_threshold_mm3": 0.0001,
+    "numeric_threshold_is_not_manufacturing_tolerance": true,
+    "removed_component_count": 8,
+    "removed_components": [
+      {
+        "volume_mm3": 4.499999999998266,
+        "center_mm": [
+          1.4280653359929967,
+          -41.241850010523336,
+          1.4999999999999993
+        ]
+      },
+      {
+        "volume_mm3": 4.49999999999859,
+        "center_mm": [
+          -1.4280653359930124,
+          -41.241850010521674,
+          1.4999999999999991
+        ]
+      },
+      {
+        "volume_mm3": 4.499997472558309,
+        "center_mm": [
+          41.241850005802846,
+          -1.4280657118720173,
+          1.5
+        ]
+      },
+      {
+        "volume_mm3": 4.500000288896329,
+        "center_mm": [
+          41.241849938752374,
+          1.428065259923888,
+          1.5
+        ]
+      },
+      {
+        "volume_mm3": 4.499999999998147,
+        "center_mm": [
+          1.428065335993026,
+          41.241850010525035,
+          1.4999999999999998
+        ]
+      },
+      {
+        "volume_mm3": 4.499999999998493,
+        "center_mm": [
+          -1.4280653359930346,
+          41.24185001052431,
+          1.5
+        ]
+      },
+      {
+        "volume_mm3": 4.499999999999459,
+        "center_mm": [
+          -41.241850010522214,
+          -1.4280653359928945,
+          1.5
+        ]
+      },
+      {
+        "volume_mm3": 4.499999999999904,
+        "center_mm": [
+          -41.24185001052217,
+          1.4280653359927136,
+          1.5000000000000004
+        ]
+      }
+    ],
+    "parameter_snapshot_matches_current_source": true,
+    "parameter_sha256": "ce0b67830d13b464700f2fb1f585856fba9ab9baae6c18be1ac29743e88b7c14"
+  },
+  "cad_summary": {
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 7490.006960196874,
+    "bounding_size_mm": [
+      124.0,
+      88.69999999999999,
+      3.0
+    ],
+    "all_openings_through": true,
+    "analytic_arc_slot_classification_checks": 88,
+    "step_roundtrip_valid": true
+  },
+  "pdf": {
+    "pages": 8,
+    "page_size": "A4 landscape",
+    "artifacts": {
+      "M30C_Rev_A5_D1_Drawings.pdf": {
+        "bytes": 245405,
+        "sha256": "c6ca785af7a612e5cf4dd25daad072823ac91690b46810e0a3700d2358f0d0e4"
+      },
+      "M30C_Rev_A5_D1_ArcSlot_Detail.svg": {
+        "bytes": 217065,
+        "sha256": "b4e9c3770b0bc1a6ec207308997a6d29c1e1861e5ab43314746a50366a2cecbf"
+      },
+      "M30C_Rev_A5_D1_ArcSlot_Detail.png": {
+        "bytes": 264701,
+        "sha256": "5495a55e53c3a4840202fb09d29dfe59196ddbec6e6b0e469b625d24553e0f48"
+      }
+    },
+    "text_outside_safe_page_area": [],
+    "native_scale_page": 7,
+    "native_path_dimensions": {
+      "outer": {
+        "pdf_path_bbox_mm": [
+          124.00001085069444,
+          88.70000144110784
+        ],
+        "nominal_bbox_mm": [
+          124,
+          88.7
+        ]
+      },
+      "central_aperture": {
+        "pdf_path_bbox_mm": [
+          76.5000139872233,
+          76.5000032212999
+        ],
+        "nominal_bbox_mm": [
+          76.5,
+          76.5
+        ]
+      },
+      "H1_arc_slot": {
+        "pdf_path_bbox_mm": [
+          3.0030405862819927,
+          3.9999810148152934
+        ],
+        "nominal_bbox_mm": [
+          3.0030302659285155,
+          3.9999755128826733
+        ]
+      },
+      "H2_arc_slot": {
+        "pdf_path_bbox_mm": [
+          3.9999810148153334,
+          3.0030273676090835
+        ],
+        "nominal_bbox_mm": [
+          3.9999755128826733,
+          3.0030302659285155
+        ]
+      },
+      "H3_arc_slot": {
+        "pdf_path_bbox_mm": [
+          3.0030273685056175,
+          3.999981014815273
+        ],
+        "nominal_bbox_mm": [
+          3.0030302659285155,
+          3.9999755128826733
+        ]
+      },
+      "H4_arc_slot": {
+        "pdf_path_bbox_mm": [
+          3.9999810148152934,
+          3.0030273685056375
+        ],
+        "nominal_bbox_mm": [
+          3.9999755128826733,
+          3.0030302659285155
+        ]
+      },
+      "E_A": {
+        "pdf_path_bbox_mm": [
+          10.000003306070962,
+          8.000006951226128
+        ],
+        "nominal_bbox_mm": [
+          10,
+          8
+        ]
+      },
+      "E_B": {
+        "pdf_path_bbox_mm": [
+          8.999988979763454,
+          7.000003390842013
+        ],
+        "nominal_bbox_mm": [
+          9,
+          7
+        ]
+      }
+    },
+    "calibration_bar_mm": [
+      49.99996270073784
+    ],
+    "font_names": [
+      "Helvetica",
+      "AAAAAA+Droid-Sans-Fallback",
+      "AAAAAB+Droid-Sans-Fallback"
+    ],
+    "visual_check": "All eight pages rendered and inspected. All four speaker openings are true arcuate contours; the old diameter-3 circle appears only as a revision reference in the detail page. No text, dimension, or line overlap observed."
+  },
+  "webgl": {
+    "record": "webgl_validation.json",
+    "sha256": "ff5c1e5dfc75fa5a0a048920b4e25efe77c0990b0c131bf1db86009d68b5db53",
+    "passed_checks": 43,
+    "final_screenshots_reviewed": true,
+    "section_record": "webgl_arc_section_validation.json",
+    "section_planes": 58,
+    "section_samples": 58312,
+    "section_failures": 0
+  },
+  "glb": {
+    "record": "glb_validation.json",
+    "sha256": "cb45ac69f770f751a9c1a3c4a95d21ba9910d330b5108be8ceb453b174814e86",
+    "validator_errors": 0,
+    "validator_warnings": 0
+  },
+  "scope": "Digital model geometry, document dimensions, format checks and offline viewer interactions. No new physical measurements.",
+  "files": [
+    {
+      "path": "M30C_Adapter_Rev_A5_D1.stp",
+      "bytes": 145507,
+      "sha256": "67498f7850fddfed07b49319cfb25f6e290b248aee849fae883c00b351769cf4"
+    },
+    {
+      "path": "M30C_Rev_A5_D1_Drawings.pdf",
+      "bytes": 245405,
+      "sha256": "c6ca785af7a612e5cf4dd25daad072823ac91690b46810e0a3700d2358f0d0e4"
+    },
+    {
+      "path": "M30C_Rev_A5_D1_WebGL.html",
+      "bytes": 1236628,
+      "sha256": "ff5c1e5dfc75fa5a0a048920b4e25efe77c0990b0c131bf1db86009d68b5db53"
+    },
+    {
+      "path": "M30C_Rev_A5_D1.glb",
+      "bytes": 494124,
+      "sha256": "cb45ac69f770f751a9c1a3c4a95d21ba9910d330b5108be8ceb453b174814e86"
+    },
+    {
+      "path": "parameters.json",
+      "bytes": 6556,
+      "sha256": "ce0b67830d13b464700f2fb1f585856fba9ab9baae6c18be1ac29743e88b7c14"
+    },
+    {
+      "path": "model_mesh.json",
+      "bytes": 1174476,
+      "sha256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "revision": "Rev A.5",
+  "status": "WORKING_DESIGN_DELIVERY",
+  "manufacturing_released": false,
+  "units": "mm",
+  "user_decisions": {
+    "plate_thickness_mm": 3,
+    "thickness_status": "provisional",
+    "material_family": "aluminum alloy",
+    "alloy_grade": null,
+    "temper": null,
+    "finish": null,
+    "ring_outer_diameter_mm": 88.7,
+    "shoulder_profile": "straight_tangent",
+    "speaker_mounting_openings": {
+      "type": "arc_slot",
+      "count": 4,
+      "width_mm": 3,
+      "extension_each_side_along_centerline_mm": 0.5,
+      "preserve_original_nominal_centers": true,
+      "source": "measurements/records/2026-12-13-arc-slot-revision.md"
+    }
+  },
+  "trial": {
+    "overall_length_mm": 124,
+    "ring_outer_diameter_mm": 88.7,
+    "ring_inner_diameter_mm": 76.5,
+    "pcd_x_mm": 82.5,
+    "pcd_y_mm": 82.5,
+    "ear_center_span_mm": 104,
+    "ear_tip_radius_mm": 10,
+    "slot_A_length_mm": 10,
+    "slot_A_width_mm": 8,
+    "slot_B_length_mm": 9,
+    "slot_B_width_mm": 7,
+    "offset_x_mm": 0,
+    "offset_y_mm": 0,
+    "A_on_left": true,
+    "speaker_opening_type": "arc_slot",
+    "speaker_slot_width_mm": 3,
+    "speaker_slot_centerline_extension_each_side_mm": 0.5,
+    "speaker_original_hole_diameter_mm": 3
+  },
+  "assumptions": [
+    "A/B actual orientation unknown",
+    "offsets zero for preview only",
+    "neither opposing speaker hole center span is independently verified; approx 82.5 is a photo reading of one attempted center-span measurement with obscured contacts",
+    "outer diameter 88.7 selected by user; inner diameter 76.5 remains a previous trial candidate; approx 76.0 front photo span has unverified contact boundary and height",
+    "slot lengths are proposals not approved manufacturing sizes; each adds +/-1 mm in X relative to its original round hole, not a guaranteed total fastener travel",
+    "speaker adapter slot width and head bearing depend on actual fasteners",
+    "coplanar uniform plate preview; vehicle support geometry unverified",
+    "ear-tip R10 is a modeling choice from the reported 10 mm center-to-end distance, not a measured OEM arc radius"
+  ],
+  "source": "measurements/records/2026-12-13-deep-review.md",
+  "evidence_review": "2026-12-13 Audit 01: geometry unchanged; photo readings and contact definitions reviewed separately.",
+  "photo_observations": [
+    {
+      "source": "materials/measurements/1000013756.jpg",
+      "feature": "rear_profile_external_span",
+      "approx_reading_mm": 74.7,
+      "status": "PHOTO_ESTIMATE_CONTACT_STEP_UNVERIFIED"
+    },
+    {
+      "source": "materials/measurements/1000013757.jpg",
+      "feature": "front_flange_external_span",
+      "approx_reading_mm": 88.7,
+      "status": "PHOTO_ESTIMATE_NOT_CALIBRATION"
+    },
+    {
+      "source": "materials/measurements/1000013758.jpg",
+      "feature": "caliper_opening_for_attempted_opposing_hole_center_span",
+      "historical_approx_reading_mm": 82.5,
+      "review_note": "Visually around 82.5 to 82.6; this is not a measurement uncertainty interval. Do not automatically add or subtract hole diameter.",
+      "status": "PHOTO_ESTIMATE_CENTER_DATUM_UNVERIFIED"
+    },
+    {
+      "source": "materials/measurements/1000013781.jpg",
+      "feature": "front_target_boundary_external_span_one_direction",
+      "approx_reading_mm": 76.0,
+      "status": "PHOTO_ESTIMATE_CONTACT_BOUNDARY_UNVERIFIED"
+    }
+  ],
+  "workflow_decision": {
+    "date": "2026-12-13",
+    "source": "measurements/records/2026-12-13-continue-with-existing-data.md",
+    "user_instruction": "我觉得0.2mm左右的误差应该没有什么影响，因此，不建议再测试了。",
+    "action": "CONTINUE_DESIGN_WITH_EXISTING_DATA",
+    "measurement_collection": "CLOSED_BY_USER_DECISION",
+    "further_measurement_requested": false,
+    "approximate_error_scale_accepted_mm": 0.2,
+    "error_scale_interpretation": "User-accepted working assumption; not a calibrated uncertainty bound and not a specified +/- machining tolerance.",
+    "machining_tolerance_mm": null,
+    "current_trial_geometry_retained": false,
+    "later_geometry_update": "Rev A.5: four 3 mm circular speaker openings changed by user request to 3 mm wide curved slots, with centerline extension +/-0.5 mm; other nominal dimensions retained."
+  },
+  "evidence_limits": {
+    "front_keepout_diameter_mm": null,
+    "front_fixed_land_inner_diameter_mm": null,
+    "verified_speaker_hole_center_span_x_mm": null,
+    "verified_speaker_hole_center_span_y_mm": null,
+    "ring_inner_diameter_status": "76_5_mm_existing_trial_value_carried_forward_no_remeasurement_requested",
+    "m30c_flange_outer_diameter_photo_read_mm": 88.7,
+    "front_target_span_photo_read_mm": 76.0,
+    "front_target_span_source": "materials/measurements/1000013781.jpg; approximate visual reading, actual boundary and height unverified",
+    "front_keepout_note": "A one-direction static photo span is not a verified fixed-land inner boundary or full motion envelope."
+  },
+  "delivery": {
+    "id": "Rev_A5_D1",
+    "geometry_revision": "Rev A.5",
+    "date": "2026-12-13",
+    "formats": [
+      "PDF",
+      "STEP_STP",
+      "WEBGL_HTML",
+      "GLB"
+    ],
+    "export_authorized": true,
+    "authorization_source": "measurements/records/2026-12-13-arc-slot-revision.md",
+    "purpose": "Working design delivery from current nominal parameters",
+    "directory": "deliverables/Rev_A5_D1",
+    "coordinate_system": {
+      "units": "mm",
+      "origin": "ring center at lower face",
+      "bottom_z": 0,
+      "top_z": 3,
+      "positive_z": "sound/front direction"
+    },
+    "cad_source": "tools/build_delivery_cad_a5.py"
+  },
+  "design_revision": {
+    "date": "2026-12-13",
+    "previous": "Rev A.4",
+    "current": "Rev A.5",
+    "source": "measurements/records/2026-12-13-arc-slot-revision.md",
+    "change": "Four speaker openings become constant-width arcuate slots centered on the existing pitch circle.",
+    "slot_definition": {
+      "path_radius_mm": 41.25,
+      "centerline_total_arc_length_mm": 1.0,
+      "extension_each_side_mm": 0.5,
+      "half_angle_radians": 0.012121212121212121,
+      "half_angle_degrees": 0.6944942971282706,
+      "width_mm": 3,
+      "end_radius_mm": 1.5,
+      "inner_arc_radius_mm": 39.75,
+      "outer_arc_radius_mm": 42.75,
+      "nominal_mid_angles_deg": [
+        0,
+        90,
+        180,
+        270
+      ]
+    },
+    "compensation_direction": "Circumferential/angular offset. Radial clearance is still set by 3 mm width and actual fastener diameter.",
+    "geometry_change_authorized": true
+  }
+}

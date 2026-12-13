@@ -1,6 +1,6 @@
 # Rev A.4 / D1 重建说明
 
-交付文件使用同一份名义参数。STEP 保留解析曲面；WebGL 使用该实体导出的显示网格；PDF 使用参数快照及 CAD 校核数据。
+本说明对应历史Rev A.4 / D1。当前Rev A.5重建说明见README-delivery-a5.md。A4构建脚本读取自身交付目录中冻结的parameters.json，避免后续工作参数改变旧版。STEP 保留解析曲面；WebGL 使用该实体导出的显示网格；PDF 使用参数快照及 CAD 校核数据。
 
 ## 目录
 

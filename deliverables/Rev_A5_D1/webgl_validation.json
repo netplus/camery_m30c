@@ -1,0 +1,590 @@
+{
+  "html_sha256": "ff5c1e5dfc75fa5a0a048920b4e25efe77c0990b0c131bf1db86009d68b5db53",
+  "checks": [
+    {
+      "name": "WebGL2 active",
+      "result": true
+    },
+    {
+      "name": "mesh matches exact STEP-source mesh",
+      "result": true
+    },
+    {
+      "name": "all 16276 CAD mesh triangles",
+      "result": true
+    },
+    {
+      "name": "GL initialization without errors",
+      "result": true
+    },
+    {
+      "name": "four arc slots metadata",
+      "result": true
+    },
+    {
+      "name": "arc slot terminology and no old round-hole labels",
+      "result": true
+    },
+    {
+      "name": "top and orthographic controls",
+      "result": true
+    },
+    {
+      "name": "body dimension labels",
+      "result": true
+    },
+    {
+      "name": "hole dimension labels",
+      "result": true
+    },
+    {
+      "name": "ear feature selected and highlighted",
+      "result": true
+    },
+    {
+      "name": "arc slot feature describes width, arc extension and original datum",
+      "result": true
+    },
+    {
+      "name": "CAD-source arc-slot highlight is a path",
+      "result": true
+    },
+    {
+      "name": "bottom view",
+      "result": true
+    },
+    {
+      "name": "side view",
+      "result": true
+    },
+    {
+      "name": "X cut produces 4 material sections and 8 cap triangles",
+      "result": true
+    },
+    {
+      "name": "X cut preserves central opening and arc slots",
+      "result": true
+    },
+    {
+      "name": "Y cut passes central aperture, two arc slots, both ear slots",
+      "result": true
+    },
+    {
+      "name": "Z cut exposes capped half-thickness plate",
+      "result": true
+    },
+    {
+      "name": "cut slider keyboard changes live section",
+      "result": true
+    },
+    {
+      "name": "picking arc slot on Z section surface",
+      "result": true
+    },
+    {
+      "name": "arc highlight retained on Z section cap",
+      "result": true
+    },
+    {
+      "name": "wireframe and edge controls",
+      "result": true
+    },
+    {
+      "name": "auto rotation advances camera",
+      "result": true
+    },
+    {
+      "name": "wheel zoom",
+      "result": true
+    },
+    {
+      "name": "pointer orbit",
+      "result": true
+    },
+    {
+      "name": "right pointer pan",
+      "result": true
+    },
+    {
+      "name": "ray picking of H1",
+      "result": true
+    },
+    {
+      "name": "all eight arc-slot extended tips beyond old circle are empty and selectable",
+      "result": true
+    },
+    {
+      "name": "pointer selects actual arc-slot extended region",
+      "result": true
+    },
+    {
+      "name": "help dialog opens",
+      "result": true
+    },
+    {
+      "name": "fullscreen enters",
+      "result": true
+    },
+    {
+      "name": "fullscreen exits",
+      "result": true
+    },
+    {
+      "name": "view image export",
+      "result": true
+    },
+    {
+      "name": "GL remains without errors",
+      "result": true
+    },
+    {
+      "name": "no console/page errors",
+      "result": true
+    },
+    {
+      "name": "no network dependency",
+      "result": true
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "result": true
+    },
+    {
+      "name": "mobile WebGL2",
+      "result": true
+    },
+    {
+      "name": "mobile view tap",
+      "result": true
+    },
+    {
+      "name": "mobile one-finger orbit",
+      "result": true
+    },
+    {
+      "name": "mobile pinch zoom",
+      "result": true
+    },
+    {
+      "name": "mobile no page errors",
+      "result": true
+    },
+    {
+      "name": "mobile no network dependency",
+      "result": true
+    }
+  ],
+  "screenshots": [
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_default.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_top_dimensions.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_hole_dimensions.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_arc_slot_highlight.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_bottom.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_section.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_section_z.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_wireframe.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl-a5/webgl_mobile.png"
+  ],
+  "pages": {
+    "desktop": {
+      "initial": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 1,
+        "triangles": 16276,
+        "capTriangles": 0,
+        "capIntervals": [],
+        "capBoundarySegments": 0,
+        "activeView": "iso",
+        "cut": {
+          "enabled": false,
+          "axis": "X",
+          "value": 0
+        },
+        "openingType": "arc_slot",
+        "slotWidth": 3,
+        "slotExtensionEachSide": 0.5,
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62,
+            -44.34999999999999,
+            0
+          ],
+          "max": [
+            62,
+            44.34999999999999,
+            3
+          ],
+          "size": [
+            124,
+            88.69999999999997,
+            3
+          ]
+        },
+        "meshSHA256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+        "canvas": [
+          1270,
+          1049
+        ],
+        "glError": 0
+      },
+      "xcut": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 13,
+        "triangles": 16276,
+        "capTriangles": 8,
+        "capIntervals": [
+          [
+            -44.35,
+            -42.75
+          ],
+          [
+            -39.75,
+            -38.25
+          ],
+          [
+            38.25,
+            39.75
+          ],
+          [
+            42.75,
+            44.35
+          ]
+        ],
+        "capBoundarySegments": 16,
+        "activeView": "iso",
+        "cut": {
+          "enabled": true,
+          "axis": "X",
+          "value": 0
+        },
+        "openingType": "arc_slot",
+        "slotWidth": 3,
+        "slotExtensionEachSide": 0.5,
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62,
+            -44.34999999999999,
+            0
+          ],
+          "max": [
+            62,
+            44.34999999999999,
+            3
+          ],
+          "size": [
+            124,
+            88.69999999999997,
+            3
+          ]
+        },
+        "meshSHA256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+        "canvas": [
+          1270,
+          1049
+        ],
+        "glError": 0
+      },
+      "ycut": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 14,
+        "triangles": 16276,
+        "capTriangles": 12,
+        "capIntervals": [
+          [
+            -61.99849825,
+            -57
+          ],
+          [
+            -47,
+            -42.75
+          ],
+          [
+            -39.75,
+            -38.25
+          ],
+          [
+            38.25,
+            39.75
+          ],
+          [
+            42.75,
+            47.5
+          ],
+          [
+            56.5,
+            61.99849825
+          ]
+        ],
+        "capBoundarySegments": 24,
+        "activeView": "iso",
+        "cut": {
+          "enabled": true,
+          "axis": "Y",
+          "value": 0
+        },
+        "openingType": "arc_slot",
+        "slotWidth": 3,
+        "slotExtensionEachSide": 0.5,
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62,
+            -44.34999999999999,
+            0
+          ],
+          "max": [
+            62,
+            44.34999999999999,
+            3
+          ],
+          "size": [
+            124,
+            88.69999999999997,
+            3
+          ]
+        },
+        "meshSHA256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+        "canvas": [
+          1270,
+          1049
+        ],
+        "glError": 0
+      },
+      "zcut": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 15,
+        "triangles": 16276,
+        "capTriangles": 4075,
+        "capIntervals": [
+          [
+            "horizontal",
+            1.5
+          ]
+        ],
+        "capBoundarySegments": 1483,
+        "activeView": "iso",
+        "cut": {
+          "enabled": true,
+          "axis": "Z",
+          "value": 1.5
+        },
+        "openingType": "arc_slot",
+        "slotWidth": 3,
+        "slotExtensionEachSide": 0.5,
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62,
+            -44.34999999999999,
+            0
+          ],
+          "max": [
+            62,
+            44.34999999999999,
+            3
+          ],
+          "size": [
+            124,
+            88.69999999999997,
+            3
+          ]
+        },
+        "meshSHA256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+        "canvas": [
+          1270,
+          1049
+        ],
+        "glError": 0
+      },
+      "final": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 67,
+        "triangles": 16276,
+        "capTriangles": 0,
+        "capIntervals": [],
+        "capBoundarySegments": 0,
+        "activeView": "iso",
+        "cut": {
+          "enabled": false,
+          "axis": "Z",
+          "value": 1.51
+        },
+        "openingType": "arc_slot",
+        "slotWidth": 3,
+        "slotExtensionEachSide": 0.5,
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62,
+            -44.34999999999999,
+            0
+          ],
+          "max": [
+            62,
+            44.34999999999999,
+            3
+          ],
+          "size": [
+            124,
+            88.69999999999997,
+            3
+          ]
+        },
+        "meshSHA256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+        "canvas": [
+          1270,
+          1049
+        ],
+        "glError": 0
+      },
+      "errors": [],
+      "console": [],
+      "requests": [
+        "file:///workspace/scratch/7cd691e75207/m30c_review_repo/deliverables/Rev_A5_D1/M30C_Rev_A5_D1_WebGL.html"
+      ]
+    },
+    "mobile": {
+      "final": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 4,
+        "triangles": 16276,
+        "capTriangles": 0,
+        "capIntervals": [],
+        "capBoundarySegments": 0,
+        "activeView": "custom",
+        "cut": {
+          "enabled": false,
+          "axis": "X",
+          "value": 0
+        },
+        "openingType": "arc_slot",
+        "slotWidth": 3,
+        "slotExtensionEachSide": 0.5,
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62,
+            -44.34999999999999,
+            0
+          ],
+          "max": [
+            62,
+            44.34999999999999,
+            3
+          ],
+          "size": [
+            124,
+            88.69999999999997,
+            3
+          ]
+        },
+        "meshSHA256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+        "canvas": [
+          780,
+          1080
+        ],
+        "glError": 0
+      },
+      "errors": [],
+      "requests": [
+        "file:///workspace/scratch/7cd691e75207/m30c_review_repo/deliverables/Rev_A5_D1/M30C_Rev_A5_D1_WebGL.html"
+      ]
+    }
+  },
+  "arc_tip_probes": [
+    {
+      "id": "H1",
+      "p": [
+        41.25,
+        -1.8
+      ],
+      "hit": "H1",
+      "material": false
+    },
+    {
+      "id": "H1",
+      "p": [
+        41.25,
+        1.8
+      ],
+      "hit": "H1",
+      "material": false
+    },
+    {
+      "id": "H2",
+      "p": [
+        1.8000000000000025,
+        41.25
+      ],
+      "hit": "H2",
+      "material": false
+    },
+    {
+      "id": "H2",
+      "p": [
+        -1.7999999999999976,
+        41.25
+      ],
+      "hit": "H2",
+      "material": false
+    },
+    {
+      "id": "H3",
+      "p": [
+        -41.25,
+        1.8000000000000052
+      ],
+      "hit": "H3",
+      "material": false
+    },
+    {
+      "id": "H3",
+      "p": [
+        -41.25,
+        -1.799999999999995
+      ],
+      "hit": "H3",
+      "material": false
+    },
+    {
+      "id": "H4",
+      "p": [
+        -1.8000000000000076,
+        -41.25
+      ],
+      "hit": "H4",
+      "material": false
+    },
+    {
+      "id": "H4",
+      "p": [
+        1.7999999999999925,
+        -41.25
+      ],
+      "hit": "H4",
+      "material": false
+    }
+  ],
+  "passed": 43,
+  "arc_section_audit": {
+    "html_sha256": "ff5c1e5dfc75fa5a0a048920b4e25efe77c0990b0c131bf1db86009d68b5db53",
+    "mesh_sha256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+    "method": "Independent circular-arc centerline distance with semicircular end caps; CAD outer profile point-in-polygon; 0.025 mm boundary exclusion for display tessellation",
+    "planes": 58,
+    "classified_samples": 58312,
+    "material_samples": 11286,
+    "aperture_samples": 16050,
+    "boundary_samples_skipped": 210,
+    "failures": []
+  },
+  "previous_A4_html_unchanged": true,
+  "revision": "Rev A.5"
+}

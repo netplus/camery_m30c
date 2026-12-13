@@ -1,0 +1,1084 @@
+{
+  "delivery_id": "Rev_A5_D1",
+  "geometry_revision": "Rev A.5",
+  "units": "mm",
+  "status": "WORKING_DESIGN_DELIVERY",
+  "manufacturing_released": false,
+  "source_parameter_file": "deliverables/Rev_A5_D1/parameters.json",
+  "source_parameter_sha256": "ce0b67830d13b464700f2fb1f585856fba9ab9baae6c18be1ac29743e88b7c14",
+  "parameters": {
+    "overall_length_mm": 124,
+    "ring_outer_diameter_mm": 88.7,
+    "ring_inner_diameter_mm": 76.5,
+    "pcd_x_mm": 82.5,
+    "pcd_y_mm": 82.5,
+    "ear_center_span_mm": 104,
+    "ear_tip_radius_mm": 10,
+    "slot_A_length_mm": 10,
+    "slot_A_width_mm": 8,
+    "slot_B_length_mm": 9,
+    "slot_B_width_mm": 7,
+    "offset_x_mm": 0,
+    "offset_y_mm": 0,
+    "A_on_left": true,
+    "speaker_opening_type": "arc_slot",
+    "speaker_slot_width_mm": 3,
+    "speaker_slot_centerline_extension_each_side_mm": 0.5,
+    "speaker_original_hole_diameter_mm": 3,
+    "plate_thickness_mm": 3
+  },
+  "bounds": {
+    "min": [
+      -62.0,
+      -44.349999999999994,
+      0.0
+    ],
+    "max": [
+      62.0,
+      44.349999999999994,
+      3.0
+    ],
+    "size": [
+      124.0,
+      88.69999999999999,
+      3.0
+    ]
+  },
+  "solid_count": 1,
+  "shape_valid": true,
+  "analytic_outer_area_mm2": 7252.039714821227,
+  "cutouts_area_mm2": 4755.370728088937,
+  "plate_net_area_mm2": 2496.6689867322903,
+  "volume_mm3": 7490.006960196874,
+  "analytic_volume_mm3": 7490.006960196871,
+  "volume_analytic_error_mm3": 3.637978807091713e-12,
+  "surface_area_mm2": 6971.209416785619,
+  "surface_type_counts": {
+    "PLANE": 10,
+    "CYLINDER": 25
+  },
+  "top_and_bottom_wire_counts": [
+    8,
+    8
+  ],
+  "mounting_openings": 6,
+  "central_apertures": 1,
+  "all_openings_through": true,
+  "speaker_arc_slots": {
+    "path_radius_mm": 41.25,
+    "width_mm": 3.0,
+    "end_radius_mm": 1.5,
+    "extension_each_side_mm": 0.5,
+    "centerline_total_arc_length_mm": 1.0,
+    "half_angle_radians": 0.012121212121212121,
+    "half_angle_degrees": 0.6944942971282706,
+    "inner_arc_radius_mm": 39.75,
+    "outer_arc_radius_mm": 42.75,
+    "nominal_mid_angles_deg": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "area_each_mm2": 10.068583470577035
+  },
+  "revision_change": {
+    "previous_revision": "Rev A.4",
+    "previous_volume_mm3": 7526.006960196875,
+    "additional_removed_area_mm2": 12.0,
+    "additional_removed_volume_mm3": 36.0,
+    "actual_volume_delta_mm3": -36.00000000000091,
+    "original_nominal_centers_preserved": true,
+    "other_nominal_parameters_unchanged": true
+  },
+  "arc_slot_classification_checks": [
+    {
+      "id": "H1_-0.75_inner_material",
+      "point_mm": [
+        39.74635753197297,
+        -0.36134047735590374,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_-0.75_inner_opening",
+      "point_mm": [
+        39.75035736668485,
+        -0.36137684049139296,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_-0.75_outer_opening",
+      "point_mm": [
+        42.74623356588458,
+        -0.3886128289727828,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_-0.75_outer_material",
+      "point_mm": [
+        42.75023340059647,
+        -0.38864919210827203,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_0_inner_material",
+      "point_mm": [
+        39.748,
+        0.0,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_0_inner_opening",
+      "point_mm": [
+        39.752,
+        0.0,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_0_outer_opening",
+      "point_mm": [
+        42.748,
+        0.0,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_0_outer_material",
+      "point_mm": [
+        42.752,
+        0.0,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_0.75_inner_material",
+      "point_mm": [
+        39.74635753197297,
+        0.36134047735590374,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_0.75_inner_opening",
+      "point_mm": [
+        39.75035736668485,
+        0.36137684049139296,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_0.75_outer_opening",
+      "point_mm": [
+        42.74623356588458,
+        0.3886128289727828,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_0.75_outer_material",
+      "point_mm": [
+        42.75023340059647,
+        0.38864919210827203,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_-1_cap_inside",
+      "point_mm": [
+        41.2288126029406,
+        -1.9978777118750113,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_-1_cap_outside",
+      "point_mm": [
+        41.22876411927937,
+        -2.001877418031042,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_-1_new_extension_z0.01",
+      "point_mm": [
+        41.21288435515847,
+        -1.749475100804297,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_-1_new_extension_z1.5",
+      "point_mm": [
+        41.21288435515847,
+        -1.749475100804297,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_-1_new_extension_z2.99",
+      "point_mm": [
+        41.21288435515847,
+        -1.749475100804297,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_1_cap_inside",
+      "point_mm": [
+        41.2288126029406,
+        1.9978777118750113,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_1_cap_outside",
+      "point_mm": [
+        41.22876411927937,
+        2.001877418031042,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H1_1_new_extension_z0.01",
+      "point_mm": [
+        41.21288435515847,
+        1.749475100804297,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_1_new_extension_z1.5",
+      "point_mm": [
+        41.21288435515847,
+        1.749475100804297,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H1_1_new_extension_z2.99",
+      "point_mm": [
+        41.21288435515847,
+        1.749475100804297,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_-0.75_inner_material",
+      "point_mm": [
+        0.36134047735590413,
+        39.74635753197297,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_-0.75_inner_opening",
+      "point_mm": [
+        0.36137684049139335,
+        39.75035736668485,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_-0.75_outer_opening",
+      "point_mm": [
+        0.38861282897278326,
+        42.74623356588458,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_-0.75_outer_material",
+      "point_mm": [
+        0.3886491921082725,
+        42.75023340059647,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_0_inner_material",
+      "point_mm": [
+        2.4338630486254496e-15,
+        39.748,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_0_inner_opening",
+      "point_mm": [
+        2.4341079779852792e-15,
+        39.752,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_0_outer_opening",
+      "point_mm": [
+        2.6175600684975527e-15,
+        42.748,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_0_outer_material",
+      "point_mm": [
+        2.6178049978573823e-15,
+        42.752,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_0.75_inner_material",
+      "point_mm": [
+        -0.36134047735589925,
+        39.74635753197297,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_0.75_inner_opening",
+      "point_mm": [
+        -0.36137684049138846,
+        39.75035736668485,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_0.75_outer_opening",
+      "point_mm": [
+        -0.38861282897277805,
+        42.74623356588458,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_0.75_outer_material",
+      "point_mm": [
+        -0.38864919210826726,
+        42.75023340059647,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_-1_cap_inside",
+      "point_mm": [
+        1.997877711875017,
+        41.22881260294059,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_-1_cap_outside",
+      "point_mm": [
+        2.001877418031048,
+        41.22876411927937,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_-1_new_extension_z0.01",
+      "point_mm": [
+        1.7494751008043017,
+        41.21288435515847,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_-1_new_extension_z1.5",
+      "point_mm": [
+        1.7494751008043017,
+        41.21288435515847,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_-1_new_extension_z2.99",
+      "point_mm": [
+        1.7494751008043017,
+        41.21288435515847,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_1_cap_inside",
+      "point_mm": [
+        -1.997877711875012,
+        41.2288126029406,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_1_cap_outside",
+      "point_mm": [
+        -2.001877418031043,
+        41.22876411927937,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H2_1_new_extension_z0.01",
+      "point_mm": [
+        -1.7494751008042966,
+        41.21288435515847,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_1_new_extension_z1.5",
+      "point_mm": [
+        -1.7494751008042966,
+        41.21288435515847,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H2_1_new_extension_z2.99",
+      "point_mm": [
+        -1.7494751008042966,
+        41.21288435515847,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_-0.75_inner_material",
+      "point_mm": [
+        -39.74635753197297,
+        0.3613404773559154,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_-0.75_inner_opening",
+      "point_mm": [
+        -39.75035736668485,
+        0.3613768404914046,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_-0.75_outer_opening",
+      "point_mm": [
+        -42.74623356588458,
+        0.38861282897279537,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_-0.75_outer_material",
+      "point_mm": [
+        -42.75023340059647,
+        0.3886491921082846,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_0_inner_material",
+      "point_mm": [
+        -39.748,
+        4.867726097250899e-15,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_0_inner_opening",
+      "point_mm": [
+        -39.752,
+        4.8682159559705584e-15,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_0_outer_opening",
+      "point_mm": [
+        -42.748,
+        5.2351201369951055e-15,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_0_outer_material",
+      "point_mm": [
+        -42.752,
+        5.235609995714765e-15,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_0.75_inner_material",
+      "point_mm": [
+        -39.74635753197297,
+        -0.36134047735590563,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_0.75_inner_opening",
+      "point_mm": [
+        -39.75035736668485,
+        -0.36137684049139485,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_0.75_outer_opening",
+      "point_mm": [
+        -42.74623356588458,
+        -0.38861282897278493,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_0.75_outer_material",
+      "point_mm": [
+        -42.75023340059647,
+        -0.38864919210827414,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_-1_cap_inside",
+      "point_mm": [
+        -41.22881260294059,
+        1.9978777118750195,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_-1_cap_outside",
+      "point_mm": [
+        -41.22876411927937,
+        2.0018774180310506,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_-1_new_extension_z0.01",
+      "point_mm": [
+        -41.21288435515847,
+        1.749475100804304,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_-1_new_extension_z1.5",
+      "point_mm": [
+        -41.21288435515847,
+        1.749475100804304,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_-1_new_extension_z2.99",
+      "point_mm": [
+        -41.21288435515847,
+        1.749475100804304,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_1_cap_inside",
+      "point_mm": [
+        -41.2288126029406,
+        -1.9978777118750093,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_1_cap_outside",
+      "point_mm": [
+        -41.22876411927937,
+        -2.0018774180310404,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H3_1_new_extension_z0.01",
+      "point_mm": [
+        -41.21288435515847,
+        -1.749475100804294,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_1_new_extension_z1.5",
+      "point_mm": [
+        -41.21288435515847,
+        -1.749475100804294,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H3_1_new_extension_z2.99",
+      "point_mm": [
+        -41.21288435515847,
+        -1.749475100804294,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_-0.75_inner_material",
+      "point_mm": [
+        -0.36134047735590014,
+        -39.74635753197297,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_-0.75_inner_opening",
+      "point_mm": [
+        -0.36137684049138935,
+        -39.75035736668485,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_-0.75_outer_opening",
+      "point_mm": [
+        -0.388612828972779,
+        -42.74623356588458,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_-0.75_outer_material",
+      "point_mm": [
+        -0.3886491921082682,
+        -42.75023340059647,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_0_inner_material",
+      "point_mm": [
+        -7.301589145876348e-15,
+        -39.748,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_0_inner_opening",
+      "point_mm": [
+        -7.302323933955838e-15,
+        -39.752,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_0_outer_opening",
+      "point_mm": [
+        -7.852680205492657e-15,
+        -42.748,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_0_outer_material",
+      "point_mm": [
+        -7.853414993572147e-15,
+        -42.752,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_0.75_inner_material",
+      "point_mm": [
+        0.36134047735588554,
+        -39.74635753197297,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_0.75_inner_opening",
+      "point_mm": [
+        0.36137684049137475,
+        -39.75035736668485,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_0.75_outer_opening",
+      "point_mm": [
+        0.3886128289727633,
+        -42.74623356588458,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_0.75_outer_material",
+      "point_mm": [
+        0.3886491921082525,
+        -42.75023340059647,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_-1_cap_inside",
+      "point_mm": [
+        -1.9978777118750037,
+        -41.2288126029406,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_-1_cap_outside",
+      "point_mm": [
+        -2.0018774180310346,
+        -41.22876411927937,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_-1_new_extension_z0.01",
+      "point_mm": [
+        -1.7494751008042881,
+        -41.21288435515847,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_-1_new_extension_z1.5",
+      "point_mm": [
+        -1.7494751008042881,
+        -41.21288435515847,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_-1_new_extension_z2.99",
+      "point_mm": [
+        -1.7494751008042881,
+        -41.21288435515847,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_1_cap_inside",
+      "point_mm": [
+        1.9978777118749886,
+        -41.2288126029406,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_1_cap_outside",
+      "point_mm": [
+        2.0018774180310195,
+        -41.22876411927937,
+        1.5
+      ],
+      "material_expected": true,
+      "passed": true
+    },
+    {
+      "id": "H4_1_new_extension_z0.01",
+      "point_mm": [
+        1.749475100804273,
+        -41.21288435515847,
+        0.01
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_1_new_extension_z1.5",
+      "point_mm": [
+        1.749475100804273,
+        -41.21288435515847,
+        1.5
+      ],
+      "material_expected": false,
+      "passed": true
+    },
+    {
+      "id": "H4_1_new_extension_z2.99",
+      "point_mm": [
+        1.749475100804273,
+        -41.21288435515847,
+        2.99
+      ],
+      "material_expected": false,
+      "passed": true
+    }
+  ],
+  "step": {
+    "path": "M30C_Adapter_Rev_A5_D1.stp",
+    "sha256": "67498f7850fddfed07b49319cfb25f6e290b248aee849fae883c00b351769cf4",
+    "bytes": 145507,
+    "units_declared": "MILLI METRE",
+    "representation": "MANIFOLD_SOLID_BREP with analytic planes and cylinders",
+    "roundtrip_valid": true,
+    "roundtrip_solid_count": 1,
+    "roundtrip_volume_mm3": 7490.00696019415,
+    "roundtrip_volume_delta_mm3": -2.72393663180992e-09,
+    "roundtrip_bounds": {
+      "min": [
+        -62.0,
+        -44.34999999999998,
+        0.0
+      ],
+      "max": [
+        62.0,
+        44.34999999999998,
+        3.0
+      ],
+      "size": [
+        124.0,
+        88.69999999999996,
+        3.0
+      ]
+    }
+  },
+  "mesh": {
+    "vertex_count": 16318,
+    "triangle_count": 16276,
+    "analytic_face_groups": 35,
+    "closed_manifold_after_position_weld": true,
+    "euler_characteristic": -12,
+    "genus": 7,
+    "outward_normals_and_winding_verified": true,
+    "mesh_deflection_mm": 0.008
+  },
+  "feature_centers_mm": [
+    {
+      "id": "center",
+      "x": 0.0,
+      "y": 0.0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H1",
+      "x": 41.25,
+      "y": 0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H2",
+      "x": 0,
+      "y": 41.25,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H3",
+      "x": -41.25,
+      "y": 0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H4",
+      "x": 0,
+      "y": -41.25,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "E_A",
+      "x": -52.0,
+      "y": 0.0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "E_B",
+      "x": 52.0,
+      "y": 0.0,
+      "z_bottom": 0,
+      "z_top": 3
+    }
+  ],
+  "datums": {
+    "O": "annulus center at bottom face",
+    "X": "from A/8mm ear toward B/7mm ear in this illustrated orientation",
+    "Y": "right-handed XY plane",
+    "Z": "toward sound/front; plate bottom=0, top=3"
+  },
+  "not_modeled": [
+    "speaker body",
+    "vehicle supports",
+    "fastener threads/heads",
+    "chamfers/countersinks",
+    "surface finishing"
+  ],
+  "build_environment": {
+    "cadquery": "2.7.0"
+  },
+  "references": [
+    "https://cadquery.readthedocs.io/en/latest/importexport.html"
+  ]
+}

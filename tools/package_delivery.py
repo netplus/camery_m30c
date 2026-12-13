@@ -18,7 +18,7 @@ SOURCE = {
     'source/tools/build_delivery_pdf.py': 'tools/build_delivery_pdf.py',
     'source/tools/build_delivery_webgl.py': 'tools/build_delivery_webgl.py',
     'source/webgl/viewer_template.html': 'webgl/viewer_template.html',
-    'source/cad/fit-parameters.json': 'cad/fit-parameters.json',
+    'source/cad/fit-parameters.json': 'deliverables/Rev_A4_D1/parameters.json',
     'source/deliverables/Rev_A4_D1/parameters.json': 'deliverables/Rev_A4_D1/parameters.json',
 }
 

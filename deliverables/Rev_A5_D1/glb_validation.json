@@ -1,0 +1,221 @@
+{
+  "geometryRevision": "Rev A.5",
+  "file": "M30C_Rev_A5_D1.glb",
+  "bytes": 494124,
+  "sha256": "cb45ac69f770f751a9c1a3c4a95d21ba9910d330b5108be8ceb453b174814e86",
+  "source": "deliverables/Rev_A5_D1/model_mesh.json",
+  "sourceSHA256": "96876bf83f08750d03f6f50f660f2c071070aef05d45ad3156273e7fbdb03fa1",
+  "sourceUnchanged": true,
+  "format": "glTF 2.0 binary (GLB)",
+  "selfContained": true,
+  "meshCount": 1,
+  "vertexCount": 16318,
+  "triangleCount": 16276,
+  "allSourceIndicesPreserved": true,
+  "originalAnalyticNormalsPreserved": true,
+  "units": "m",
+  "upAxis": "+Y",
+  "coordinateMapping": "[x,y,z] mm -> [x,z,-y] * 0.001 m",
+  "sizeInGLTFCoordinatesM": [
+    0.12399999797344208,
+    0.003000000026077032,
+    0.08869999647140503
+  ],
+  "sizeRestoredToOriginalAxesMM": [
+    123.99999797344208,
+    88.69999647140503,
+    3.000000026077032
+  ],
+  "maxVertexRoundTripErrorMM": 1.8613513148579841e-06,
+  "maxNormalRoundTripError": 2.969238277472641e-08,
+  "finiteUnitNormalsAndOutwardWinding": true,
+  "closedManifoldAfterPositionWeld": true,
+  "connectedComponents": 1,
+  "eulerCharacteristic": -12,
+  "genus": 7,
+  "throughOpenings": [
+    {
+      "id": "center",
+      "originalCenterMM": [
+        0,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H1",
+      "originalCenterMM": [
+        41.25,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H2",
+      "originalCenterMM": [
+        0,
+        41.25
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H3",
+      "originalCenterMM": [
+        -41.25,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H4",
+      "originalCenterMM": [
+        0,
+        -41.25
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "E_A",
+      "originalCenterMM": [
+        -52,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "E_B",
+      "originalCenterMM": [
+        52,
+        0
+      ],
+      "unobstructed": true
+    }
+  ],
+  "positiveMaterialRayControlsPassed": true,
+  "speakerArcSlots": {
+    "path_radius_mm": 41.25,
+    "width_mm": 3.0,
+    "end_radius_mm": 1.5,
+    "extension_each_side_mm": 0.5,
+    "centerline_total_arc_length_mm": 1.0,
+    "half_angle_radians": 0.012121212121212121,
+    "half_angle_degrees": 0.6944942971282706,
+    "inner_arc_radius_mm": 39.75,
+    "outer_arc_radius_mm": 42.75,
+    "nominal_mid_angles_deg": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "area_each_mm2": 10.068583470577035
+  },
+  "newArcSlotExtensionRayChecks": [
+    {
+      "id": "H1_-1",
+      "originalPointMM": [
+        41.21288435515847,
+        -1.749475100804297
+      ],
+      "newExtensionUnobstructed": true
+    },
+    {
+      "id": "H1_1",
+      "originalPointMM": [
+        41.21288435515847,
+        1.749475100804297
+      ],
+      "newExtensionUnobstructed": true
+    },
+    {
+      "id": "H2_-1",
+      "originalPointMM": [
+        1.7494751008043017,
+        41.21288435515847
+      ],
+      "newExtensionUnobstructed": true
+    },
+    {
+      "id": "H2_1",
+      "originalPointMM": [
+        -1.7494751008042966,
+        41.21288435515847
+      ],
+      "newExtensionUnobstructed": true
+    },
+    {
+      "id": "H3_-1",
+      "originalPointMM": [
+        -41.21288435515847,
+        1.749475100804304
+      ],
+      "newExtensionUnobstructed": true
+    },
+    {
+      "id": "H3_1",
+      "originalPointMM": [
+        -41.21288435515847,
+        -1.749475100804294
+      ],
+      "newExtensionUnobstructed": true
+    },
+    {
+      "id": "H4_-1",
+      "originalPointMM": [
+        -1.7494751008042881,
+        -41.21288435515847
+      ],
+      "newExtensionUnobstructed": true
+    },
+    {
+      "id": "H4_1",
+      "originalPointMM": [
+        1.749475100804273,
+        -41.21288435515847
+      ],
+      "newExtensionUnobstructed": true
+    }
+  ],
+  "radialMaterialRayControlsPassed": true,
+  "khronosValidator": {
+    "uri": "M30C_Rev_A5_D1.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "M30C Rev A.5 GLB exporter",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 489288
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 1,
+      "totalVertexCount": 16318,
+      "totalTriangleCount": 16276,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  },
+  "references": [
+    "https://github.com/KhronosGroup/glTF-Validator",
+    "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+  ]
+}

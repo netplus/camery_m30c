@@ -2,7 +2,7 @@
 """Generate the authorized Rev A.4 D1 CAD working deliverable.
 
 The boundary is analytic (lines and circular arcs), not a tessellated STEP.
-Units are millimeters. The only nominal inputs are cad/fit-parameters.json.
+Units are millimeters. The nominal inputs are the frozen deliverables/Rev_A4_D1/parameters.json snapshot.
 The user explicitly requested STEP on 2026-12-13 after accepting existing data.
 This script does not change the formal manufacturing-release state.
 
@@ -260,7 +260,7 @@ def render_views(mesh):
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
-    source=ROOT/'cad/fit-parameters.json'
+    source=ROOT/'deliverables/Rev_A4_D1/parameters.json'
     d=json.loads(source.read_text());p=dict(d['trial']);p['plate_thickness_mm']=d['user_decisions']['plate_thickness_mm']
     body,outer_face,hole_centers=make_cad(p)
     bbox=bounds(body)
@@ -303,7 +303,7 @@ def main():
     surface_types=Counter(f.geomType() for f in body.Faces())
     metrics={'delivery_id':'Rev_A4_D1','geometry_revision':'Rev A.4','units':'mm',
              'status':'WORKING_DESIGN_DELIVERY','manufacturing_released':False,
-             'source_parameter_file':'cad/fit-parameters.json',
+             'source_parameter_file':'deliverables/Rev_A4_D1/parameters.json',
              'source_parameter_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),
              'parameters':p,'bounds':bbox,'solid_count':len(body.Solids()),'shape_valid':body.isValid(),
              'analytic_outer_area_mm2':outer_area,'cutouts_area_mm2':hole_area,
