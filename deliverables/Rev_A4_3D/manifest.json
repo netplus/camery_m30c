@@ -1,0 +1,50 @@
+{
+  "geometry_revision": "Rev A.4",
+  "based_on": "Rev_A4_D1",
+  "date": "2026-12-13",
+  "primary_interactive_file": "M30C_Rev_A4_3D.html",
+  "model_formats": [
+    "HTML",
+    "GLB",
+    "STEP"
+  ],
+  "html_identical_to_validated_D1": true,
+  "step_identical_to_validated_D1": true,
+  "files": [
+    {
+      "path": "M30C_Rev_A4_3D.glb",
+      "bytes": 488964,
+      "sha256": "76ed0889cc1cfa220fe662c7350ad7d64c1b8db7cb37b3db5e8c5785883954f8"
+    },
+    {
+      "path": "M30C_Rev_A4_3D.html",
+      "bytes": 1207537,
+      "sha256": "3d5a51df6710b5dba9ac653d55a3932a28adb792b2f3ab5800657c6c8377f7fe"
+    },
+    {
+      "path": "M30C_Rev_A4_3D.stp",
+      "bytes": 85524,
+      "sha256": "67ec3c63336de58398233cc9ccd54a0404280be037063d9012185c59ae041a48"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1827,
+      "sha256": "2646e70728af8af928632ca6defaaefb97bf1612bdd19cee7b69a35e28b88b07"
+    },
+    {
+      "path": "glb_validation.json",
+      "bytes": 3095,
+      "sha256": "c7f366a69005fe8765aa6d36b4d1b3416334fc94bbaa5706d3363479177d215a"
+    },
+    {
+      "path": "parameters.json",
+      "bytes": 5007,
+      "sha256": "6850b37e7508143768e95a10e805cc3587b473aeeef2acaec913f2938de22752"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 336886,
+      "sha256": "75ad33d42d75abae6198c36536bd725f6210cc8ab659fb18c350d631adb70a5c"
+    }
+  ]
+}

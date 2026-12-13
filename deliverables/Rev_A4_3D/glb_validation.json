@@ -1,0 +1,136 @@
+{
+  "geometryRevision": "Rev A.4",
+  "file": "M30C_Rev_A4_3D.glb",
+  "bytes": 488964,
+  "sha256": "76ed0889cc1cfa220fe662c7350ad7d64c1b8db7cb37b3db5e8c5785883954f8",
+  "source": "deliverables/Rev_A4_D1/model_mesh.json",
+  "sourceSHA256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a",
+  "sourceUnchanged": true,
+  "format": "glTF 2.0 binary (GLB)",
+  "selfContained": true,
+  "meshCount": 1,
+  "vertexCount": 16182,
+  "triangleCount": 16164,
+  "allSourceIndicesPreserved": true,
+  "originalAnalyticNormalsPreserved": true,
+  "units": "m",
+  "upAxis": "+Y",
+  "coordinateMapping": "[x,y,z] mm -> [x,z,-y] * 0.001 m",
+  "sizeInGLTFCoordinatesM": [
+    0.12399999797344208,
+    0.003000000026077032,
+    0.08869999647140503
+  ],
+  "sizeRestoredToOriginalAxesMM": [
+    123.99999797344208,
+    88.69999647140503,
+    3.000000026077032
+  ],
+  "maxVertexRoundTripErrorMM": 1.8613513148579841e-06,
+  "maxNormalRoundTripError": 2.969238277472641e-08,
+  "finiteUnitNormalsAndOutwardWinding": true,
+  "closedManifoldAfterPositionWeld": true,
+  "connectedComponents": 1,
+  "eulerCharacteristic": -12,
+  "genus": 7,
+  "throughOpenings": [
+    {
+      "id": "center",
+      "originalCenterMM": [
+        0,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H1",
+      "originalCenterMM": [
+        41.25,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H2",
+      "originalCenterMM": [
+        0,
+        41.25
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H3",
+      "originalCenterMM": [
+        -41.25,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "H4",
+      "originalCenterMM": [
+        0,
+        -41.25
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "E_A",
+      "originalCenterMM": [
+        -52,
+        0
+      ],
+      "unobstructed": true
+    },
+    {
+      "id": "E_B",
+      "originalCenterMM": [
+        52,
+        0
+      ],
+      "unobstructed": true
+    }
+  ],
+  "positiveMaterialRayControlsPassed": true,
+  "khronosValidator": {
+    "uri": "M30C_Rev_A4_3D.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "M30C Rev A.4 GLB exporter",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 485352
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 1,
+      "totalVertexCount": 16182,
+      "totalTriangleCount": 16164,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  },
+  "references": [
+    "https://github.com/KhronosGroup/glTF-Validator",
+    "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+  ]
+}

@@ -23,6 +23,8 @@
 
 用户已明确要求PDF、STP及精细WebGL，本轮按现有参数生成工作版交付，不再补测。几何仍为Rev A.4，D1为本次交付编号。
 
+**直接用鼠标查看完整三维模型：** 下载 [M30C_Rev_A4_3D.html](deliverables/Rev_A4_3D/M30C_Rev_A4_3D.html) 后用浏览器打开。左键拖动旋转、滚轮缩放、右键拖动平移。[三维模型专用包](deliverables/M30C_Rev_A4_3D.zip) 同时提供 HTML、GLB 与 STP，几何沿用本次 D1。[使用说明](deliverables/Rev_A4_3D/README.md)。
+
 - [完整交付包 ZIP](deliverables/M30C_Rev_A4_D1_Package.zip)
 - [中文PDF尺寸图册](deliverables/Rev_A4_D1/M30C_Rev_A4_D1_Drawings.pdf)
 - [CAD实体 STEP / .stp](deliverables/Rev_A4_D1/M30C_Adapter_Rev_A4_D1.stp)
