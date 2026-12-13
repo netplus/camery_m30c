@@ -16,7 +16,7 @@
   "trial": {
     "overall_length_mm": 124,
     "ring_outer_diameter_mm": 88.7,
-    "ring_inner_diameter_mm": 75,
+    "ring_inner_diameter_mm": 76.5,
     "pcd_x_mm": 82.5,
     "pcd_y_mm": 82.5,
     "speaker_hole_diameter_mm": 3,
@@ -34,7 +34,7 @@
     "A/B actual orientation unknown",
     "offsets zero for preview only",
     "second opposing speaker hole span not verified",
-    "outer diameter 88.7 selected by user; inner diameter 75 provisional pending front-side keepout measurement",
+    "outer diameter 88.7 selected by user; trial inner diameter 76.5 proposed after approximate 76.0 mm front flange boundary photo reading; dynamic clearance and fit unverified",
     "slot lengths are proposals not approved manufacturing sizes",
     "speaker hole machining diameter depends on fastener type",
     "coplanar uniform plate preview; vehicle support geometry unverified"
@@ -42,7 +42,10 @@
   "source": "measurements/records/2026-12-12-preliminary.md",
   "pending_measurement": {
     "front_keepout_diameter_mm": null,
-    "ring_inner_diameter_status": "provisional_75_mm_pending_front_measurement",
-    "m30c_flange_outer_diameter_photo_read_mm": 88.7
+    "ring_inner_diameter_status": "proposed_76_5_mm_pending_user_confirmation_and_fit",
+    "m30c_flange_outer_diameter_photo_read_mm": 88.7,
+    "front_flange_inner_diameter_photo_read_mm": 76,
+    "front_flange_inner_diameter_source": "1000013781.jpg (2026-12-13); visual reading approximate",
+    "front_keepout_note": "Approximate static front boundary reading is not a verified full motion envelope."
   }
 }

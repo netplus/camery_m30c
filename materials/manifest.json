@@ -1,5 +1,5 @@
 {
-  "description": "All distinct source and generated artifacts recovered from this conversation as of 2026-12-12. Original file bytes preserved. Historical drafts and generated guide are not manufacturing data. Three .jpg filenames actually contain WebP data; names preserved.",
+  "description": "Source and historical generated artifacts indexed through 2026-12-13. Not all files uploaded; see README. Four .jpg filenames contain original WebP bytes.",
   "files": [
     {
       "path": "materials/reference/image(1).webp",
@@ -90,6 +90,12 @@
       "bytes": 2997179,
       "sha256": "82f1b3c5bdf956ac39f3ad142de9e37fb7e617040b238fa6b1a597e5687b1bbd",
       "kind": "generated_guide"
+    },
+    {
+      "path": "materials/measurements/1000013781.jpg",
+      "bytes": 120282,
+      "sha256": "1e191b2884d412d165e530f54a834166fb2a3224481e148c381647f4d0fe7e29",
+      "kind": "user_original"
     }
   ]
 }

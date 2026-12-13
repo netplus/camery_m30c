@@ -27,7 +27,7 @@
 | [docs/measurement.md](docs/measurement.md) | 实物测量说明、基准和照片清单 |
 | [docs/measurement-layout.svg](docs/measurement-layout.svg) | 更新后的六孔测量示意 |
 | [docs/ear-profile.svg](docs/ear-profile.svg) | Rev A.4 直斜肩与尺寸试配草案图 |
-| [cad/fit-parameters.json](cad/fit-parameters.json) | 最新试配参数及未验证假设（外径88.7，内径复核待补） |
+| [cad/fit-parameters.json](cad/fit-parameters.json) | 最新试配参数及未验证假设（外径88.7，建议试配内径76.5） |
 | [materials/README.md](materials/README.md) | 原始素材归档状态、文件清单与校验方法 |
 | [measurements/template.csv](measurements/template.csv) | 现场测量填写表，S/V/D 数据全部留空 |
 | [measurements/template.json](measurements/template.json) | 机器可读模板，数值均为 null |
@@ -37,7 +37,7 @@
 
 ## 最新测量进展
 
-2026-12-12 已收到 M30C 初步照片读数与用户提供的原车卷尺读数。记录见 [实测数据与试配方案（待复核）](measurements/records/2026-12-12-preliminary.md)。当前造型仍为 Rev A.4；建议车侧两个孔改用 X 向腰形孔，保留各自原始孔宽，复测修正后整体长度目标为 124 mm、中心距 104 mm、两孔宽分别 8/7 mm，孔中心至各自外端均为 10 mm，报告数值闭合差为零。建议试配腰形孔为 10×8 和 9×7 mm，未确认实际左右方向。腰形孔长度及端部尺寸属于未定稿试配建议，已纳入预览模型。斜肩为直线，厚度暂定3 mm，材料铝合金。最新用户决定：主体外径按88.7 mm，不放大；内径75 mm仅作试配，等待正面内径测量复核。待装配和强度验证。正式实测模板仍保持空白；状态仍为 MEASUREMENT_PENDING。
+2026-12-12 已收到 M30C 初步照片读数与用户提供的原车卷尺读数。记录见 [实测数据与试配方案（待复核）](measurements/records/2026-12-12-preliminary.md)。当前造型仍为 Rev A.4；建议车侧两个孔改用 X 向腰形孔，保留各自原始孔宽，复测修正后整体长度目标为 124 mm、中心距 104 mm、两孔宽分别 8/7 mm，孔中心至各自外端均为 10 mm，报告数值闭合差为零。建议试配腰形孔为 10×8 和 9×7 mm，未确认实际左右方向。腰形孔长度及端部尺寸属于未定稿试配建议，已纳入预览模型。斜肩为直线，厚度暂定3 mm，材料铝合金。最新用户决定：主体外径按88.7 mm，不放大；2026-12-13 新照片正面法兰内缘读数约76.0 mm，建议试配内径76.5 mm（待用户确认及避空验证），替代此前75 mm。待装配和强度验证。正式实测模板仍保持空白；状态仍为 MEASUREMENT_PENDING。
 
 ## 阶段与验收
 
@@ -50,7 +50,7 @@
 | 样件与装车验证 | 未开始 | 无干涉/异响/松动，原装螺丝可靠夹紧，安全审查 |
 | CNC 正式发布 | 未开始 | 审核通过的 STEP、PDF 加工图、DXF（适用时）、BOM 与版本记录 |
 
-下一步优先取得 M30C 正面固定法兰内缘/悬边避空直径复测值，再标定内径；其余 S/V 项继续按测量说明补齐。持 M30C 裸机及实际插头完成 S01–S10；安装人员在车辆上完成 V01–V06。左/右/中置分别记录，不假定尺寸相同。实测数据按样品和安装位置分别保存至 measurements/records/，不要将示意尺寸录为实测值。D 组参数待测量后计算与审核。
+下一步优先确认试配内径76.5 mm、正面另一方向边界及完整运动避空；其余 S/V 项继续按测量说明补齐。持 M30C 裸机及实际插头完成 S01–S10；安装人员在车辆上完成 V01–V06。左/右/中置分别记录，不假定尺寸相同。实测数据按样品和安装位置分别保存至 measurements/records/，不要将示意尺寸录为实测值。D 组参数待测量后计算与审核。
 
 ## 参考资料与边界
 
