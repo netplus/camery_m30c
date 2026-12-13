@@ -1,16 +1,17 @@
 /*
  M30C / Rev A.4 — PRELIMINARY FIT PREVIEW ONLY
  User: straight tangent shoulders, tentative 3 mm, aluminum alloy.
+ 2026-12-13: continue with existing inputs; no repeat measurements requested.
  Values in this file are trial design inputs, NOT validated measurements.
  See fit-parameters.json. A on left is an unconfirmed illustration convention.
  Flat adapter only; no fictitious speaker/vehicle envelope is included.
 */
 $fn=180;
-assert($preview, "MEASUREMENT_PENDING: preview only; manufacturing/export prohibited.");
+assert($preview, "DESIGN_FROM_EXISTING_DATA: preview only; manufacturing/export prohibited.");
 ring_od=88.7; // user-selected nominal trial OD; no extra oversizing
 ring_id=76.5; // prior trial candidate only; approx. 76 mm photo span has unverified contact boundary/height
 pcd_x=82.5; // trial: photo contact method does not verify center distance
-pcd_y=82.5; // trial: second axis unmeasured; verify both axes separately
+pcd_y=82.5; // assumed equal to X; carried forward by user decision, not separately measured
 speaker_hole=3; // trial, actual fastening pending
 thickness=3; // provisional
 ear_span=104;

@@ -1,6 +1,6 @@
 # CNC 发布验收清单（尚未开始发布）
 
-当前状态：MEASUREMENT_PENDING。Rev A.4 仅概念模型。正式图纸必须经过下列关卡，未经用户确认不得标为 CNC_RELEASED。
+当前工作状态：DESIGN_FROM_EXISTING_DATA。用户于2026-12-13决定按现有数据继续设计、本轮不再补测。以下为正式制造发布的历史检查项，保留事实状态；不作为本轮继续方案建模或图纸整理时重复索要测量的理由。本次未自动完成这些项目或改变manufacturing_released=false。
 
 ## G1 实物数据冻结
 

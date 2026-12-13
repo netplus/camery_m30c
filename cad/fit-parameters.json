@@ -1,6 +1,6 @@
 {
   "revision": "Rev A.4",
-  "status": "MEASUREMENT_PENDING",
+  "status": "DESIGN_FROM_EXISTING_DATA",
   "manufacturing_released": false,
   "units": "mm",
   "user_decisions": {
@@ -41,17 +41,6 @@
     "ear-tip R10 is a modeling choice from the reported 10 mm center-to-end distance, not a measured OEM arc radius"
   ],
   "source": "measurements/records/2026-12-13-deep-review.md",
-  "pending_measurement": {
-    "front_keepout_diameter_mm": null,
-    "front_fixed_land_inner_diameter_mm": null,
-    "verified_speaker_hole_center_span_x_mm": null,
-    "verified_speaker_hole_center_span_y_mm": null,
-    "ring_inner_diameter_status": "prior_76_5_mm_trial_candidate_pending_contact_definition_and_fit",
-    "m30c_flange_outer_diameter_photo_read_mm": 88.7,
-    "front_target_span_photo_read_mm": 76.0,
-    "front_target_span_source": "materials/measurements/1000013781.jpg; approximate visual reading, actual boundary and height unverified",
-    "front_keepout_note": "A one-direction static photo span is not a verified fixed-land inner boundary or full motion envelope."
-  },
   "evidence_review": "2026-12-13 Audit 01: geometry unchanged; photo readings and contact definitions reviewed separately.",
   "photo_observations": [
     {
@@ -79,5 +68,28 @@
       "approx_reading_mm": 76.0,
       "status": "PHOTO_ESTIMATE_CONTACT_BOUNDARY_UNVERIFIED"
     }
-  ]
+  ],
+  "workflow_decision": {
+    "date": "2026-12-13",
+    "source": "measurements/records/2026-12-13-continue-with-existing-data.md",
+    "user_instruction": "我觉得0.2mm左右的误差应该没有什么影响，因此，不建议再测试了。",
+    "action": "CONTINUE_DESIGN_WITH_EXISTING_DATA",
+    "measurement_collection": "CLOSED_BY_USER_DECISION",
+    "further_measurement_requested": false,
+    "approximate_error_scale_accepted_mm": 0.2,
+    "error_scale_interpretation": "User-accepted working assumption; not a calibrated uncertainty bound and not a specified +/- machining tolerance.",
+    "machining_tolerance_mm": null,
+    "current_trial_geometry_retained": true
+  },
+  "evidence_limits": {
+    "front_keepout_diameter_mm": null,
+    "front_fixed_land_inner_diameter_mm": null,
+    "verified_speaker_hole_center_span_x_mm": null,
+    "verified_speaker_hole_center_span_y_mm": null,
+    "ring_inner_diameter_status": "76_5_mm_existing_trial_value_carried_forward_no_remeasurement_requested",
+    "m30c_flange_outer_diameter_photo_read_mm": 88.7,
+    "front_target_span_photo_read_mm": 76.0,
+    "front_target_span_source": "materials/measurements/1000013781.jpg; approximate visual reading, actual boundary and height unverified",
+    "front_keepout_note": "A one-direction static photo span is not a verified fixed-land inner boundary or full motion envelope."
+  }
 }
