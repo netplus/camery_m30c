@@ -8,13 +8,13 @@
 $fn=180;
 assert($preview, "MEASUREMENT_PENDING: preview only; manufacturing/export prohibited.");
 ring_od=88.7; // user-selected nominal trial OD; no extra oversizing
-ring_id=76.5; // proposed fit diameter, approx. 76 mm front boundary; pending user confirmation and motion clearance verification
-pcd_x=82.5;
-pcd_y=82.5; // assumed equal to X; verify separately
+ring_id=76.5; // prior trial candidate only; approx. 76 mm photo span has unverified contact boundary/height
+pcd_x=82.5; // trial: photo contact method does not verify center distance
+pcd_y=82.5; // trial: second axis unmeasured; verify both axes separately
 speaker_hole=3; // trial, actual fastening pending
 thickness=3; // provisional
 ear_span=104;
-ear_tip_radius=10;
+ear_tip_radius=10; // modeling choice, not a measured OEM arc radius
 overall_length_target=124;
 offset_x=0; // trial only; verify on car
 A_on_left=true;

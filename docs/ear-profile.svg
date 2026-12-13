@@ -11,6 +11,6 @@
 
 </g>
 <g fill="none" stroke="#526b80" stroke-width="1"><path d="M90 339 V87 M710 339 V87 M140 319 V111 M660 319 V111"/><path d="M90 91 H710 M140 115 H660 M208.75 343 H591.25" marker-start="url(#a)" marker-end="url(#a)"/><path d="M140 366 L100 578 H45 M660 364 L700 578 H755"/></g>
-<g font-family="sans-serif" font-size="14" fill="#233b50" text-anchor="middle"><text x="400" y="84">124 mm</text><text x="400" y="108">104 mm</text><text x="400" y="330">内径 Ø76.5（试配待确认）</text><text x="400" y="380">外径 Ø88.7 · PCD Ø82.5 · 4×Ø3</text><text x="110" y="597">A：10×8</text><text x="690" y="597">B：9×7</text><text x="400" y="620">两侧端圆 R10</text></g>
+<g font-family="sans-serif" font-size="14" fill="#233b50" text-anchor="middle"><text x="400" y="84">124 mm</text><text x="400" y="108">104 mm</text><text x="400" y="330">内径 Ø76.5（候选，边界待核）</text><text x="400" y="380">外径 Ø88.7 · 两轴孔距暂取82.5</text><text x="400" y="403">4×Ø3为预览值；孔心距与紧固方案待核</text><text x="110" y="597">A：10×8</text><text x="690" y="597">B：9×7</text><text x="400" y="620">两侧端圆 R10（建模选择）</text></g>
 <rect x="90" y="642" width="620" height="15" fill="#b8cbd9" stroke="#426781"/><path d="M730 642 V657" stroke="#526b80" marker-start="url(#a)" marker-end="url(#a)"/>
 <g font-family="sans-serif" font-size="14" fill="#233b50"><text x="739" y="654">3</text><text x="90" y="682">侧视：厚度暂定3 mm · 铝合金（牌号/状态/表面处理待定）</text></g></svg>

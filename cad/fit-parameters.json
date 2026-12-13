@@ -33,19 +33,51 @@
   "assumptions": [
     "A/B actual orientation unknown",
     "offsets zero for preview only",
-    "second opposing speaker hole span not verified",
-    "outer diameter 88.7 selected by user; trial inner diameter 76.5 proposed after approximate 76.0 mm front flange boundary photo reading; dynamic clearance and fit unverified",
-    "slot lengths are proposals not approved manufacturing sizes",
-    "speaker hole machining diameter depends on fastener type",
-    "coplanar uniform plate preview; vehicle support geometry unverified"
+    "neither opposing speaker hole center span is independently verified; approx 82.5 is a photo reading of one attempted center-span measurement with obscured contacts",
+    "outer diameter 88.7 selected by user; inner diameter 76.5 remains a previous trial candidate; approx 76.0 front photo span has unverified contact boundary and height",
+    "slot lengths are proposals not approved manufacturing sizes; each adds +/-1 mm in X relative to its original round hole, not a guaranteed total fastener travel",
+    "speaker adapter machining hole diameter and head bearing depend on actual fasteners",
+    "coplanar uniform plate preview; vehicle support geometry unverified",
+    "ear-tip R10 is a modeling choice from the reported 10 mm center-to-end distance, not a measured OEM arc radius"
   ],
-  "source": "measurements/records/2026-12-12-preliminary.md",
+  "source": "measurements/records/2026-12-13-deep-review.md",
   "pending_measurement": {
     "front_keepout_diameter_mm": null,
-    "ring_inner_diameter_status": "proposed_76_5_mm_pending_user_confirmation_and_fit",
+    "front_fixed_land_inner_diameter_mm": null,
+    "verified_speaker_hole_center_span_x_mm": null,
+    "verified_speaker_hole_center_span_y_mm": null,
+    "ring_inner_diameter_status": "prior_76_5_mm_trial_candidate_pending_contact_definition_and_fit",
     "m30c_flange_outer_diameter_photo_read_mm": 88.7,
-    "front_flange_inner_diameter_photo_read_mm": 76,
-    "front_flange_inner_diameter_source": "1000013781.jpg (2026-12-13); visual reading approximate",
-    "front_keepout_note": "Approximate static front boundary reading is not a verified full motion envelope."
-  }
+    "front_target_span_photo_read_mm": 76.0,
+    "front_target_span_source": "materials/measurements/1000013781.jpg; approximate visual reading, actual boundary and height unverified",
+    "front_keepout_note": "A one-direction static photo span is not a verified fixed-land inner boundary or full motion envelope."
+  },
+  "evidence_review": "2026-12-13 Audit 01: geometry unchanged; photo readings and contact definitions reviewed separately.",
+  "photo_observations": [
+    {
+      "source": "materials/measurements/1000013756.jpg",
+      "feature": "rear_profile_external_span",
+      "approx_reading_mm": 74.7,
+      "status": "PHOTO_ESTIMATE_CONTACT_STEP_UNVERIFIED"
+    },
+    {
+      "source": "materials/measurements/1000013757.jpg",
+      "feature": "front_flange_external_span",
+      "approx_reading_mm": 88.7,
+      "status": "PHOTO_ESTIMATE_NOT_CALIBRATION"
+    },
+    {
+      "source": "materials/measurements/1000013758.jpg",
+      "feature": "caliper_opening_for_attempted_opposing_hole_center_span",
+      "historical_approx_reading_mm": 82.5,
+      "review_note": "Visually around 82.5 to 82.6; this is not a measurement uncertainty interval. Do not automatically add or subtract hole diameter.",
+      "status": "PHOTO_ESTIMATE_CENTER_DATUM_UNVERIFIED"
+    },
+    {
+      "source": "materials/measurements/1000013781.jpg",
+      "feature": "front_target_boundary_external_span_one_direction",
+      "approx_reading_mm": 76.0,
+      "status": "PHOTO_ESTIMATE_CONTACT_BOUNDARY_UNVERIFIED"
+    }
+  ]
 }

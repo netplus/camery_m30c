@@ -1,6 +1,6 @@
 # 九代凯美瑞 M30C 双耳转接圈
 
-**项目状态：数据待补充（MEASUREMENT_PENDING）｜Rev A.4｜2026-12-12**
+**项目状态：数据待补充（MEASUREMENT_PENDING）｜Rev A.4｜2026-12-13**
 
 **最终目标：** 设计一套适配九代凯美瑞原仪表台安装位与 RS Audio Neo M30C 的转接圈，形成经过实物验证、能够交付 CNC 加工的完整图纸和三维模型。
 
@@ -27,7 +27,7 @@
 | [docs/measurement.md](docs/measurement.md) | 实物测量说明、基准和照片清单 |
 | [docs/measurement-layout.svg](docs/measurement-layout.svg) | 更新后的六孔测量示意 |
 | [docs/ear-profile.svg](docs/ear-profile.svg) | Rev A.4 直斜肩与尺寸试配草案图 |
-| [cad/fit-parameters.json](cad/fit-parameters.json) | 最新试配参数及未验证假设（外径88.7，建议试配内径76.5） |
+| [cad/fit-parameters.json](cad/fit-parameters.json) | 最新试配参数及证据等级（外径88.7，内径76.5仍为候选） |
 | [materials/README.md](materials/README.md) | 原始素材归档状态、文件清单与校验方法 |
 | [measurements/template.csv](measurements/template.csv) | 现场测量填写表，S/V/D 数据全部留空 |
 | [measurements/template.json](measurements/template.json) | 机器可读模板，数值均为 null |
@@ -37,7 +37,13 @@
 
 ## 最新测量进展
 
-2026-12-12 已收到 M30C 初步照片读数与用户提供的原车卷尺读数。记录见 [实测数据与试配方案（待复核）](measurements/records/2026-12-12-preliminary.md)。当前造型仍为 Rev A.4；建议车侧两个孔改用 X 向腰形孔，保留各自原始孔宽，复测修正后整体长度目标为 124 mm、中心距 104 mm、两孔宽分别 8/7 mm，孔中心至各自外端均为 10 mm，报告数值闭合差为零。建议试配腰形孔为 10×8 和 9×7 mm，未确认实际左右方向。腰形孔长度及端部尺寸属于未定稿试配建议，已纳入预览模型。斜肩为直线，厚度暂定3 mm，材料铝合金。最新用户决定：主体外径按88.7 mm，不放大；2026-12-13 新照片正面法兰内缘读数约76.0 mm，建议试配内径76.5 mm（待用户确认及避空验证），替代此前75 mm。待装配和强度验证。正式实测模板仍保持空白；状态仍为 MEASUREMENT_PENDING。
+**2026-12-13 已完成原始照片深度复核，几何版号仍为 Rev A.4。** 详见[深度复核报告](measurements/records/2026-12-13-deep-review.md)、[复测填写表](measurements/records/2026-12-13-remeasurement.csv)及[复核图册](docs/reviews/M30C_measurement_deep_review_2026-12-13.pdf)。
+
+主体外径保持用户指定88.7 mm。背面约74.7应称后部轮廓外跨；对孔照片约82.5只是一次开度估读，两组孔心距均未标定；新照片约76.0的具体接触边界、高度及固定/运动属性仍待实物确认。内径76.5继续保留为此前试配候选，不能凭本次照片复看直接定型。现有照片未出现足以大幅改写读数的证据，但读数名称和证据等级已修正。
+
+原车报告的总长124、中心距104、孔宽8/7及端部净距6/6.5在沿X测量的条件下闭合。端圆R10、零偏心、两轴孔距均暂取82.5及槽总长10/9仍是模型假设或候选值。两个槽各比原圆孔新增X向±1 mm范围，不能把102至106 mm视为保证的实际装配孔距范围。直斜肩、铝合金、厚3 mm（暂定）及六孔拓扑保持。
+
+原始估读与历次文字测量保留在[初步记录](measurements/records/2026-12-12-preliminary.md)中追溯；当前解释以深度复核记录为准。模板与新复测表的读数栏留空，状态仍为 MEASUREMENT_PENDING。
 
 ## 阶段与验收
 
@@ -50,7 +56,7 @@
 | 样件与装车验证 | 未开始 | 无干涉/异响/松动，原装螺丝可靠夹紧，安全审查 |
 | CNC 正式发布 | 未开始 | 审核通过的 STEP、PDF 加工图、DXF（适用时）、BOM 与版本记录 |
 
-下一步优先确认试配内径76.5 mm、正面另一方向边界及完整运动避空；其余 S/V 项继续按测量说明补齐。持 M30C 裸机及实际插头完成 S01–S10；安装人员在车辆上完成 V01–V06。左/右/中置分别记录，不假定尺寸相同。实测数据按样品和安装位置分别保存至 measurements/records/，不要将示意尺寸录为实测值。D 组参数待测量后计算与审核。
+下一步优先确认正面实际接触边界与两组真实孔心距，取得实物数据后再选择内径；其余 S/V 项继续按测量说明补齐。持 M30C 裸机及实际插头完成 S01–S10；安装人员在车辆上完成 V01–V06。左/右/中置分别记录，不假定尺寸相同。实测数据按样品和安装位置分别保存至 measurements/records/，不要将示意尺寸录为实测值。D 组参数待测量后计算与审核。
 
 ## 参考资料与边界
 
