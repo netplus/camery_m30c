@@ -1,0 +1,172 @@
+{
+  "delivery_id": "Rev_A4_D1",
+  "geometry_revision": "Rev A.4",
+  "units": "mm",
+  "status": "WORKING_DESIGN_DELIVERY",
+  "manufacturing_released": false,
+  "source_parameter_file": "cad/fit-parameters.json",
+  "source_parameter_sha256": "6850b37e7508143768e95a10e805cc3587b473aeeef2acaec913f2938de22752",
+  "parameters": {
+    "overall_length_mm": 124,
+    "ring_outer_diameter_mm": 88.7,
+    "ring_inner_diameter_mm": 76.5,
+    "pcd_x_mm": 82.5,
+    "pcd_y_mm": 82.5,
+    "speaker_hole_diameter_mm": 3,
+    "ear_center_span_mm": 104,
+    "ear_tip_radius_mm": 10,
+    "slot_A_length_mm": 10,
+    "slot_A_width_mm": 8,
+    "slot_B_length_mm": 9,
+    "slot_B_width_mm": 7,
+    "offset_x_mm": 0,
+    "offset_y_mm": 0,
+    "A_on_left": true,
+    "plate_thickness_mm": 3
+  },
+  "bounds": {
+    "min": [
+      -62.0,
+      -44.349999999999994,
+      0.0
+    ],
+    "max": [
+      62.0,
+      44.349999999999994,
+      3.0
+    ],
+    "size": [
+      124.0,
+      88.69999999999999,
+      3.0
+    ]
+  },
+  "solid_count": 1,
+  "shape_valid": true,
+  "analytic_outer_area_mm2": 7252.039714821227,
+  "cutouts_area_mm2": 4743.370728088937,
+  "plate_net_area_mm2": 2508.6689867322903,
+  "volume_mm3": 7526.006960196875,
+  "analytic_volume_mm3": 7526.006960196871,
+  "volume_analytic_error_mm3": 4.547473508864641e-12,
+  "surface_area_mm2": 6971.209416785623,
+  "surface_type_counts": {
+    "PLANE": 10,
+    "CYLINDER": 13
+  },
+  "top_and_bottom_wire_counts": [
+    8,
+    8
+  ],
+  "mounting_openings": 6,
+  "central_apertures": 1,
+  "all_openings_through": true,
+  "step": {
+    "path": "M30C_Adapter_Rev_A4_D1.stp",
+    "sha256": "67ec3c63336de58398233cc9ccd54a0404280be037063d9012185c59ae041a48",
+    "bytes": 85524,
+    "units_declared": "MILLI METRE",
+    "representation": "MANIFOLD_SOLID_BREP with analytic planes and cylinders",
+    "roundtrip_valid": true,
+    "roundtrip_solid_count": 1,
+    "roundtrip_volume_mm3": 7526.006960194129,
+    "roundtrip_volume_delta_mm3": -2.7466739993542433e-09,
+    "roundtrip_bounds": {
+      "min": [
+        -62.0,
+        -44.34999999999998,
+        0.0
+      ],
+      "max": [
+        62.0,
+        44.34999999999998,
+        3.0
+      ],
+      "size": [
+        124.0,
+        88.69999999999996,
+        3.0
+      ]
+    }
+  },
+  "mesh": {
+    "vertex_count": 16182,
+    "triangle_count": 16164,
+    "analytic_face_groups": 23,
+    "closed_manifold_after_position_weld": true,
+    "euler_characteristic": -12,
+    "genus": 7,
+    "outward_normals_and_winding_verified": true,
+    "mesh_deflection_mm": 0.008
+  },
+  "feature_centers_mm": [
+    {
+      "id": "center",
+      "x": 0.0,
+      "y": 0.0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H1",
+      "x": 41.25,
+      "y": 0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H2",
+      "x": 0,
+      "y": 41.25,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H3",
+      "x": -41.25,
+      "y": 0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "H4",
+      "x": 0,
+      "y": -41.25,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "E_A",
+      "x": -52.0,
+      "y": 0.0,
+      "z_bottom": 0,
+      "z_top": 3
+    },
+    {
+      "id": "E_B",
+      "x": 52.0,
+      "y": 0.0,
+      "z_bottom": 0,
+      "z_top": 3
+    }
+  ],
+  "datums": {
+    "O": "annulus center at bottom face",
+    "X": "from A/8mm ear toward B/7mm ear in this illustrated orientation",
+    "Y": "right-handed XY plane",
+    "Z": "toward sound/front; plate bottom=0, top=3"
+  },
+  "not_modeled": [
+    "speaker body",
+    "vehicle supports",
+    "fastener threads/heads",
+    "chamfers/countersinks",
+    "surface finishing"
+  ],
+  "build_environment": {
+    "cadquery": "2.7.0"
+  },
+  "references": [
+    "https://cadquery.readthedocs.io/en/latest/importexport.html"
+  ]
+}

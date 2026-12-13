@@ -1,6 +1,6 @@
 # 九代凯美瑞 M30C 双耳转接圈
 
-**项目状态：按现有数据继续设计（DESIGN_FROM_EXISTING_DATA）｜Rev A.4｜2026-12-13**
+**项目状态：工作版交付（WORKING_DESIGN_DELIVERY）｜Rev A.4｜2026-12-13**
 
 **最终目标：** 设计一套适配九代凯美瑞原仪表台安装位与 RS Audio Neo M30C 的转接圈，形成经过实物验证、能够交付 CNC 加工的完整图纸和三维模型。
 
@@ -19,6 +19,18 @@
 - 内孔必须避开振膜、悬边、高音等禁压区域；承压仅作用在固定法兰。
 - 是否保留原喇叭网罩、是否使用密封垫、铝合金牌号/状态、紧固形式、厚度验证及数量待确认。
 
+## 当前交付：Rev A.4 / D1
+
+用户已明确要求PDF、STP及精细WebGL，本轮按现有参数生成工作版交付，不再补测。几何仍为Rev A.4，D1为本次交付编号。
+
+- [完整交付包 ZIP](deliverables/M30C_Rev_A4_D1_Package.zip)
+- [中文PDF尺寸图册](deliverables/Rev_A4_D1/M30C_Rev_A4_D1_Drawings.pdf)
+- [CAD实体 STEP / .stp](deliverables/Rev_A4_D1/M30C_Adapter_Rev_A4_D1.stp)
+- [离线WebGL演示 HTML](deliverables/Rev_A4_D1/M30C_Rev_A4_D1_WebGL.html)（下载后在浏览器打开）
+- [交付说明与参数](deliverables/Rev_A4_D1/README.md)
+
+STEP采用精确BRep实体，WebGL使用同源细分网格，PDF采用相同参数。本次用户请求已授权工作文件导出；制造放行状态独立保留，不以旧版仅预览要求阻止文件交付。
+
 ## 工作入口
 
 | 文件 | 用途 |
@@ -31,7 +43,8 @@
 | [materials/README.md](materials/README.md) | 原始素材归档状态、文件清单与校验方法 |
 | [measurements/template.csv](measurements/template.csv) | 现场测量填写表，S/V/D 数据全部留空 |
 | [measurements/template.json](measurements/template.json) | 机器可读模板，数值均为 null |
-| [cad/M30C_adapter_parametric.scad](cad/M30C_adapter_parametric.scad) | Rev A.4 直斜肩平板试配参数模型，禁止加工输出 |
+| [tools/build_delivery_cad.py](tools/build_delivery_cad.py) | 当前精确CAD工作源、STEP及WebGL网格生成 |
+| [cad/M30C_adapter_parametric.scad](cad/M30C_adapter_parametric.scad) | 前序SCAD预览源，当前实体交付采用上列CAD源 |
 | [docs/release-checklist.md](docs/release-checklist.md) | CNC 发布条件与最终交付要求 |
 | [AGENTS.md](AGENTS.md) | 后续协作和数据治理约定 |
 
@@ -58,11 +71,11 @@
 | 结构方案 | 已确认 | 上置圈/下置 M30C、双耳六孔共线关系 |
 | Rev A.4 示意模型、待测项目 | 已更新（非加工） | 四条直斜肩、凸圆端及3 mm铝合金试配参数；实际装配待验证 |
 | 本轮测量收集 | **按用户决定收束** | 采用现有读数继续工作；不安排重复补测 |
-| 模型与图纸整理 | **按现有输入继续** | 保留工作数值及来源，整理设计；正式加工参数另行形成 |
+| PDF / STEP / WebGL工作版 | **Rev A.4 / D1** | 按现有输入交付文件并检查数字、实体及显示一致性 |
 | 样件与装车验证 | 未开始 | 无干涉/异响/松动，原装螺丝可靠夹紧，安全审查 |
 | CNC 正式发布 | 未开始 | 审核通过的 STEP、PDF 加工图、DXF（适用时）、BOM 与版本记录 |
 
-下一步按现有工作参数继续模型与图纸整理。本轮不再以补测作为继续工作的条件；保留原始估读、试配选择及实际未知项，不自动更改数值几何或给全部尺寸套用±0.2 mm加工公差。
+当前已按现有参数形成D1工作版；本轮不再补测。保留原始估读与工作选择，不自动给全部尺寸套用±0.2 mm加工公差。导出授权见[本轮请求](measurements/records/2026-12-13-delivery-request.md)。
 
 ## 参考资料与边界
 
@@ -72,4 +85,4 @@
 
 2026-12-12 新附件仅用于耳部形态参考，图示数字及原件卡扣均不直接移植；详见 [参考图解读](docs/reference-artifacts.md#2026-12-12-耳部造型参考)。原 Rev A PDF/HTML/ZIP 为历史版本，耳部轮廓以本仓库 Rev A.4 为准（历史版本见[原始素材索引](docs/reference-artifacts.md)）。
 
-本项目在 CNC_RELEASED 前，禁止将任何 CAD、SVG、尺寸表或示意图交付为加工依据。
+当前文件按用户请求提供用于设计沟通、CAD交换与演示；正式生产批准与工作文件交付分别记录。原始来源、参数、CAD源和验证记录随项目保留。

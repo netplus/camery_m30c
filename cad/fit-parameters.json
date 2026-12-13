@@ -1,6 +1,6 @@
 {
   "revision": "Rev A.4",
-  "status": "DESIGN_FROM_EXISTING_DATA",
+  "status": "WORKING_DESIGN_DELIVERY",
   "manufacturing_released": false,
   "units": "mm",
   "user_decisions": {
@@ -91,5 +91,27 @@
     "front_target_span_photo_read_mm": 76.0,
     "front_target_span_source": "materials/measurements/1000013781.jpg; approximate visual reading, actual boundary and height unverified",
     "front_keepout_note": "A one-direction static photo span is not a verified fixed-land inner boundary or full motion envelope."
+  },
+  "delivery": {
+    "id": "Rev_A4_D1",
+    "geometry_revision": "Rev A.4",
+    "date": "2026-12-13",
+    "formats": [
+      "PDF",
+      "STEP_STP",
+      "WEBGL_HTML"
+    ],
+    "export_authorized": true,
+    "authorization_source": "measurements/records/2026-12-13-delivery-request.md",
+    "purpose": "Working design delivery from current nominal parameters",
+    "directory": "deliverables/Rev_A4_D1",
+    "coordinate_system": {
+      "units": "mm",
+      "origin": "ring center at lower face",
+      "bottom_z": 0,
+      "top_z": 3,
+      "positive_z": "sound/front direction"
+    },
+    "cad_source": "tools/build_delivery_cad.py"
   }
 }

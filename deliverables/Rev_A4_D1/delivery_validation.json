@@ -1,0 +1,273 @@
+{
+  "delivery_id": "Rev_A4_D1",
+  "date": "2026-12-13",
+  "status": "WORKING_DESIGN_DELIVERY",
+  "units": "mm",
+  "manufacturing_released": false,
+  "parameter_snapshot_sha256": "6850b37e7508143768e95a10e805cc3587b473aeeef2acaec913f2938de22752",
+  "source_parameter_snapshot_and_cad_metric_hashes_match": true,
+  "nominal_parameters": {
+    "overall_length_mm": 124,
+    "ring_outer_diameter_mm": 88.7,
+    "ring_inner_diameter_mm": 76.5,
+    "pcd_x_mm": 82.5,
+    "pcd_y_mm": 82.5,
+    "speaker_hole_diameter_mm": 3,
+    "ear_center_span_mm": 104,
+    "ear_tip_radius_mm": 10,
+    "slot_A_length_mm": 10,
+    "slot_A_width_mm": 8,
+    "slot_B_length_mm": 9,
+    "slot_B_width_mm": 7,
+    "offset_x_mm": 0,
+    "offset_y_mm": 0,
+    "A_on_left": true
+  },
+  "thickness_mm": 3,
+  "cad": {
+    "valid": true,
+    "solid_count": 1,
+    "bbox_mm": [
+      124.0,
+      88.69999999999996,
+      3.0
+    ],
+    "volume_mm3": 7526.006960194129,
+    "point_classification": [
+      {
+        "id": "central",
+        "point": [
+          0,
+          0,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "H1",
+        "point": [
+          41.25,
+          0,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "H2",
+        "point": [
+          0,
+          41.25,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "H3",
+        "point": [
+          -41.25,
+          0,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "H4",
+        "point": [
+          0,
+          -41.25,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "A",
+        "point": [
+          -52,
+          0,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "B",
+        "point": [
+          52,
+          0,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "ring_material",
+        "point": [
+          40,
+          8,
+          1.5
+        ],
+        "expected_material": true,
+        "material_present": true
+      },
+      {
+        "id": "shoulder_material",
+        "point": [
+          50,
+          12,
+          1.5
+        ],
+        "expected_material": true,
+        "material_present": true
+      },
+      {
+        "id": "A_end_material",
+        "point": [
+          -57.5,
+          0,
+          1.5
+        ],
+        "expected_material": true,
+        "material_present": true
+      },
+      {
+        "id": "B_end_material",
+        "point": [
+          56.8,
+          0,
+          1.5
+        ],
+        "expected_material": true,
+        "material_present": true
+      },
+      {
+        "id": "outside_tip",
+        "point": [
+          62.1,
+          0,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      },
+      {
+        "id": "outside_body",
+        "point": [
+          0,
+          44.45,
+          1.5
+        ],
+        "expected_material": false,
+        "material_present": false
+      }
+    ]
+  },
+  "mesh": {
+    "signed_volume_mm3": 7526.141731490363,
+    "relative_volume_difference": 1.7907410522879996e-05,
+    "max_unit_normal_length_error": 6.978662425716209e-09
+  },
+  "pdf": {
+    "pages": 7,
+    "page_size": "A4 landscape",
+    "bytes": 238421,
+    "sha256": "0c27c0414425bbdeafb4edc495080fffe3c18a51741e1740b52589031905a969",
+    "text_outside_safe_page_area": [],
+    "native_scale_page": 6,
+    "native_path_dimensions_mm": {
+      "outer": [
+        124.00001085069444,
+        88.70000144110784
+      ],
+      "central_aperture": [
+        76.5000139872233,
+        76.5000032212999
+      ],
+      "H1": [
+        2.9999891493055553,
+        3.0000106811523435
+      ],
+      "H2": [
+        3.0000106811523435,
+        2.9999999152289494
+      ],
+      "H3": [
+        2.9999999152289494,
+        3.0000106811523435
+      ],
+      "H4": [
+        3.0000106811523435,
+        2.9999999152289494
+      ],
+      "E_A": [
+        10.000003306070962,
+        8.000006951226128
+      ],
+      "E_B": [
+        8.999988979763454,
+        7.000003390842013
+      ]
+    },
+    "calibration_bar_mm": [
+      49.99996270073784
+    ],
+    "fonts": [
+      "Helvetica",
+      "AAAAAA+Droid-Sans-Fallback",
+      "AAAAAB+Droid-Sans-Fallback"
+    ],
+    "visual_check": "All seven pages rendered and inspected. A-slot dimension line and B-slot radius leader were moved to avoid overlaps. CJK glyphs are readable."
+  },
+  "webgl": {
+    "file": "M30C_Rev_A4_D1_WebGL.html",
+    "sha256": "3d5a51df6710b5dba9ac653d55a3932a28adb792b2f3ab5800657c6c8377f7fe",
+    "check_count": 35,
+    "passed": 35,
+    "details": "webgl_validation.json",
+    "offline_only_self_file_request": true,
+    "desktop_and_mobile_runtime": "Chromium WebGL2; headless SwiftShader backend",
+    "display_triangles": 16164,
+    "gl_errors": 0,
+    "page_errors": 0,
+    "console_errors": 0,
+    "final_desktop_section_mobile_screenshots_reviewed": true,
+    "bounding_box_note": "Viewer metadata retains the conservative triangulation bounding box. Nominal machining geometry and exact dimensions are defined by the analytic STEP and PDF."
+  },
+  "checks_scope": "Digital file geometry, dimensions, document layout, and local offline viewer functionality; no new physical measurement was requested or performed.",
+  "files": [
+    {
+      "name": "M30C_Adapter_Rev_A4_D1.stp",
+      "bytes": 85524,
+      "sha256": "67ec3c63336de58398233cc9ccd54a0404280be037063d9012185c59ae041a48"
+    },
+    {
+      "name": "M30C_Rev_A4_D1_Drawings.pdf",
+      "bytes": 238421,
+      "sha256": "0c27c0414425bbdeafb4edc495080fffe3c18a51741e1740b52589031905a969"
+    },
+    {
+      "name": "M30C_Rev_A4_D1_WebGL.html",
+      "bytes": 1207537,
+      "sha256": "3d5a51df6710b5dba9ac653d55a3932a28adb792b2f3ab5800657c6c8377f7fe"
+    },
+    {
+      "name": "parameters.json",
+      "bytes": 5007,
+      "sha256": "6850b37e7508143768e95a10e805cc3587b473aeeef2acaec913f2938de22752"
+    },
+    {
+      "name": "model_mesh.json",
+      "bytes": 1158642,
+      "sha256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a"
+    },
+    {
+      "name": "model_metrics.json",
+      "bytes": 3816,
+      "sha256": "8c88130d3381cdc05c0d62026c71ea7e2b74991258d3f0c10e0d9d9b169a8886"
+    }
+  ]
+}

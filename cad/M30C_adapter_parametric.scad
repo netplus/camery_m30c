@@ -1,5 +1,6 @@
 /*
- M30C / Rev A.4 — PRELIMINARY FIT PREVIEW ONLY
+ M30C / Rev A.4 — LEGACY SCAD PREVIEW
+ Current authorized STEP source: tools/build_delivery_cad.py (Rev_A4_D1).
  User: straight tangent shoulders, tentative 3 mm, aluminum alloy.
  2026-12-13: continue with existing inputs; no repeat measurements requested.
  Values in this file are trial design inputs, NOT validated measurements.

@@ -1,0 +1,158 @@
+{
+  "delivery_id": "Rev_A4_D1",
+  "date": "2026-12-13",
+  "units": "mm",
+  "path_base": "M30C_Rev_A4_D1 ZIP root",
+  "excludes": [
+    "manifest.json (this manifest)",
+    "outer ZIP archive"
+  ],
+  "files": [
+    {
+      "path": "M30C_Adapter_Rev_A4_D1.stp",
+      "repository_path": "deliverables/Rev_A4_D1/M30C_Adapter_Rev_A4_D1.stp",
+      "bytes": 85524,
+      "sha256": "67ec3c63336de58398233cc9ccd54a0404280be037063d9012185c59ae041a48"
+    },
+    {
+      "path": "M30C_Rev_A4_D1_Drawings.pdf",
+      "repository_path": "deliverables/Rev_A4_D1/M30C_Rev_A4_D1_Drawings.pdf",
+      "bytes": 238421,
+      "sha256": "0c27c0414425bbdeafb4edc495080fffe3c18a51741e1740b52589031905a969"
+    },
+    {
+      "path": "M30C_Rev_A4_D1_WebGL.html",
+      "repository_path": "deliverables/Rev_A4_D1/M30C_Rev_A4_D1_WebGL.html",
+      "bytes": 1207537,
+      "sha256": "3d5a51df6710b5dba9ac653d55a3932a28adb792b2f3ab5800657c6c8377f7fe"
+    },
+    {
+      "path": "README.md",
+      "repository_path": "deliverables/Rev_A4_D1/README.md",
+      "bytes": 3391,
+      "sha256": "fcedf470c39391d1b72ac24593e051dcb550b52917e27b93a39ffaec50e39753"
+    },
+    {
+      "path": "delivery_validation.json",
+      "repository_path": "deliverables/Rev_A4_D1/delivery_validation.json",
+      "bytes": 6633,
+      "sha256": "377df8467537b4a112bbbb096f3d7b7a2a3bc81733e4250d2b29f0278309bdce"
+    },
+    {
+      "path": "model_mesh.json",
+      "repository_path": "deliverables/Rev_A4_D1/model_mesh.json",
+      "bytes": 1158642,
+      "sha256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a"
+    },
+    {
+      "path": "model_metrics.json",
+      "repository_path": "deliverables/Rev_A4_D1/model_metrics.json",
+      "bytes": 3816,
+      "sha256": "8c88130d3381cdc05c0d62026c71ea7e2b74991258d3f0c10e0d9d9b169a8886"
+    },
+    {
+      "path": "parameters.json",
+      "repository_path": "deliverables/Rev_A4_D1/parameters.json",
+      "bytes": 5007,
+      "sha256": "6850b37e7508143768e95a10e805cc3587b473aeeef2acaec913f2938de22752"
+    },
+    {
+      "path": "render_isometric.png",
+      "repository_path": "deliverables/Rev_A4_D1/render_isometric.png",
+      "bytes": 151702,
+      "sha256": "f4756719b3d99da94888cd64efcfe51a76bb268f5131cdcba6b0f67c9e24e2c9"
+    },
+    {
+      "path": "render_side.png",
+      "repository_path": "deliverables/Rev_A4_D1/render_side.png",
+      "bytes": 4753,
+      "sha256": "c5b74b7a655e53afab45dc274d4b6670b8af7b3e7b7013a842d3a45d0ed7f5e8"
+    },
+    {
+      "path": "render_top.png",
+      "repository_path": "deliverables/Rev_A4_D1/render_top.png",
+      "bytes": 189670,
+      "sha256": "798289c0c4dd474f670e8bd3a07d39b702eff18a4a7b56ec865fca3a4590f59c"
+    },
+    {
+      "path": "webgl_default.png",
+      "repository_path": "deliverables/Rev_A4_D1/webgl_default.png",
+      "bytes": 336886,
+      "sha256": "75ad33d42d75abae6198c36536bd725f6210cc8ab659fb18c350d631adb70a5c"
+    },
+    {
+      "path": "webgl_mobile.png",
+      "repository_path": "deliverables/Rev_A4_D1/webgl_mobile.png",
+      "bytes": 331312,
+      "sha256": "e5525e4e4a025a52a64bcfdba1e58237e2828989c10984cc4ec27e090f33e4f3"
+    },
+    {
+      "path": "webgl_section.png",
+      "repository_path": "deliverables/Rev_A4_D1/webgl_section.png",
+      "bytes": 301106,
+      "sha256": "ad74abe2cf4bdf42e05b82f9d339721bb0083d5c0521cf92ff2c2ced13cc82f2"
+    },
+    {
+      "path": "webgl_validation.json",
+      "repository_path": "deliverables/Rev_A4_D1/webgl_validation.json",
+      "bytes": 10775,
+      "sha256": "85356bbd000bf03f6fb231482ae9bbeefe211b058aa04f10534e7a1513ef4ba5"
+    }
+  ],
+  "sources": [
+    {
+      "path": "source/README.md",
+      "repository_path": "tools/README-delivery.md",
+      "bytes": 2588,
+      "sha256": "e2cd92578496c9df8d01b44413189d22c346d2fa23517db637d20dd4f0dd81df"
+    },
+    {
+      "path": "source/tools/README-delivery.md",
+      "repository_path": "tools/README-delivery.md",
+      "bytes": 2588,
+      "sha256": "e2cd92578496c9df8d01b44413189d22c346d2fa23517db637d20dd4f0dd81df"
+    },
+    {
+      "path": "source/tools/requirements-delivery.txt",
+      "repository_path": "tools/requirements-delivery.txt",
+      "bytes": 80,
+      "sha256": "c3f6d2ba9a6f80e29507f189e5e3eabfe159aa89add9e848fd00d581de53f5fe"
+    },
+    {
+      "path": "source/tools/build_delivery_cad.py",
+      "repository_path": "tools/build_delivery_cad.py",
+      "bytes": 18405,
+      "sha256": "c895668c305f182d3329a251ec70b7297bf0aef41e7d3ab088c5b3d211758817"
+    },
+    {
+      "path": "source/tools/build_delivery_pdf.py",
+      "repository_path": "tools/build_delivery_pdf.py",
+      "bytes": 21560,
+      "sha256": "ae7c490a04c51852cf8d54c1f654bc415fa180a37be8c5086a2522fd2d130f30"
+    },
+    {
+      "path": "source/tools/build_delivery_webgl.py",
+      "repository_path": "tools/build_delivery_webgl.py",
+      "bytes": 1182,
+      "sha256": "dc5f7aa4c6fb135b608e0128eeea1794f1583c472ead4e432d11c2a147c00a9d"
+    },
+    {
+      "path": "source/webgl/viewer_template.html",
+      "repository_path": "webgl/viewer_template.html",
+      "bytes": 46038,
+      "sha256": "cb946ac50d36a567c18c5bf9b9613ccdc4b9979217fcf61315f92cb21cf17bf9"
+    },
+    {
+      "path": "source/cad/fit-parameters.json",
+      "repository_path": "cad/fit-parameters.json",
+      "bytes": 5007,
+      "sha256": "6850b37e7508143768e95a10e805cc3587b473aeeef2acaec913f2938de22752"
+    },
+    {
+      "path": "source/deliverables/Rev_A4_D1/parameters.json",
+      "repository_path": "deliverables/Rev_A4_D1/parameters.json",
+      "bytes": 5007,
+      "sha256": "6850b37e7508143768e95a10e805cc3587b473aeeef2acaec913f2938de22752"
+    }
+  ]
+}

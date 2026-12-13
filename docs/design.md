@@ -1,4 +1,6 @@
-# 结构与标定设计 / Rev A.4（禁止加工）
+# 结构与设计 / Rev A.4
+
+> 当前交付为[Rev A.4 / D1](../deliverables/Rev_A4_D1/README.md)：按用户最新请求提供PDF、STEP实体及独立WebGL。采用现有工作尺寸，本轮不再补测。精确实体源为tools/build_delivery_cad.py；前序SCAD保留预览用途。
 
 > 最新执行决定（2026-12-13）：本轮不再安排补测/复测，按现有工作参数继续设计。内径76.5和两轴孔距82.5沿用现有模型输入；约0.2 mm为用户接受的误差量级。下文未验证事项用于记录证据边界，不构成本轮再次索要测量的任务清单。见[决定记录](../measurements/records/2026-12-13-continue-with-existing-data.md)。
 

@@ -1,0 +1,452 @@
+{
+  "html_sha256": "3d5a51df6710b5dba9ac653d55a3932a28adb792b2f3ab5800657c6c8377f7fe",
+  "checks": [
+    {
+      "name": "WebGL2 active",
+      "result": true
+    },
+    {
+      "name": "mesh matches exact STEP-source mesh",
+      "result": true
+    },
+    {
+      "name": "all 16164 CAD mesh triangles",
+      "result": true
+    },
+    {
+      "name": "GL initialization without errors",
+      "result": true
+    },
+    {
+      "name": "top and orthographic controls",
+      "result": true
+    },
+    {
+      "name": "body dimension labels",
+      "result": true
+    },
+    {
+      "name": "hole dimension labels",
+      "result": true
+    },
+    {
+      "name": "ear feature selected and highlighted",
+      "result": true
+    },
+    {
+      "name": "bottom view",
+      "result": true
+    },
+    {
+      "name": "side view",
+      "result": true
+    },
+    {
+      "name": "X cut produces 4 material sections and 8 cap triangles",
+      "result": true
+    },
+    {
+      "name": "X cut preserves central opening and mounting holes",
+      "result": true
+    },
+    {
+      "name": "Y cut passes central aperture, two Ø3 holes, both ear slots",
+      "result": true
+    },
+    {
+      "name": "Z cut exposes capped half-thickness plate",
+      "result": true
+    },
+    {
+      "name": "cut slider keyboard changes live section",
+      "result": true
+    },
+    {
+      "name": "wireframe and edge controls",
+      "result": true
+    },
+    {
+      "name": "auto rotation advances camera",
+      "result": true
+    },
+    {
+      "name": "wheel zoom",
+      "result": true
+    },
+    {
+      "name": "pointer orbit",
+      "result": true
+    },
+    {
+      "name": "right pointer pan",
+      "result": true
+    },
+    {
+      "name": "ray picking of H1",
+      "result": true
+    },
+    {
+      "name": "help dialog opens",
+      "result": true
+    },
+    {
+      "name": "fullscreen enters",
+      "result": true
+    },
+    {
+      "name": "fullscreen exits",
+      "result": true
+    },
+    {
+      "name": "view image export",
+      "result": true
+    },
+    {
+      "name": "GL remains without errors",
+      "result": true
+    },
+    {
+      "name": "no console/page errors",
+      "result": true
+    },
+    {
+      "name": "no network dependency",
+      "result": true
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "result": true
+    },
+    {
+      "name": "mobile WebGL2",
+      "result": true
+    },
+    {
+      "name": "mobile view tap",
+      "result": true
+    },
+    {
+      "name": "mobile one-finger orbit",
+      "result": true
+    },
+    {
+      "name": "mobile pinch zoom",
+      "result": true
+    },
+    {
+      "name": "mobile no page errors",
+      "result": true
+    },
+    {
+      "name": "mobile no network dependency",
+      "result": true
+    }
+  ],
+  "screenshots": [
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_default.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_top_dimensions.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_hole_dimensions.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_bottom.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_section.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_section_z.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_wireframe.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/delivery-webgl/webgl_mobile.png"
+  ],
+  "pages": {
+    "desktop": {
+      "initial": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 1,
+        "triangles": 16164,
+        "capTriangles": 0,
+        "capIntervals": [],
+        "capBoundarySegments": 0,
+        "activeView": "iso",
+        "cut": {
+          "enabled": false,
+          "axis": "X",
+          "value": 0
+        },
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62.00019504869537,
+            -44.35085817173476,
+            -0.0008581717347709592
+          ],
+          "max": [
+            62.00019504869537,
+            44.35085817173476,
+            3.000858171734771
+          ],
+          "size": [
+            124.00039009739073,
+            88.70171634346951,
+            3.0017163434695417
+          ]
+        },
+        "meshSHA256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a",
+        "canvas": [
+          1270,
+          1030
+        ],
+        "glError": 0
+      },
+      "xcut": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 11,
+        "triangles": 16164,
+        "capTriangles": 8,
+        "capIntervals": [
+          [
+            -44.35,
+            -42.75
+          ],
+          [
+            -39.75,
+            -38.25
+          ],
+          [
+            38.25,
+            39.75
+          ],
+          [
+            42.75,
+            44.35
+          ]
+        ],
+        "capBoundarySegments": 16,
+        "activeView": "iso",
+        "cut": {
+          "enabled": true,
+          "axis": "X",
+          "value": 0
+        },
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62.00019504869537,
+            -44.35085817173476,
+            -0.0008581717347709592
+          ],
+          "max": [
+            62.00019504869537,
+            44.35085817173476,
+            3.000858171734771
+          ],
+          "size": [
+            124.00039009739073,
+            88.70171634346951,
+            3.0017163434695417
+          ]
+        },
+        "meshSHA256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a",
+        "canvas": [
+          1270,
+          1030
+        ],
+        "glError": 0
+      },
+      "ycut": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 12,
+        "triangles": 16164,
+        "capTriangles": 12,
+        "capIntervals": [
+          [
+            -61.99849825,
+            -57
+          ],
+          [
+            -47,
+            -42.75
+          ],
+          [
+            -39.75,
+            -38.25
+          ],
+          [
+            38.25,
+            39.75
+          ],
+          [
+            42.75,
+            47.5
+          ],
+          [
+            56.5,
+            61.99849825
+          ]
+        ],
+        "capBoundarySegments": 24,
+        "activeView": "iso",
+        "cut": {
+          "enabled": true,
+          "axis": "Y",
+          "value": 0
+        },
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62.00019504869537,
+            -44.35085817173476,
+            -0.0008581717347709592
+          ],
+          "max": [
+            62.00019504869537,
+            44.35085817173476,
+            3.000858171734771
+          ],
+          "size": [
+            124.00039009739073,
+            88.70171634346951,
+            3.0017163434695417
+          ]
+        },
+        "meshSHA256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a",
+        "canvas": [
+          1270,
+          1030
+        ],
+        "glError": 0
+      },
+      "zcut": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 13,
+        "triangles": 16164,
+        "capTriangles": 4047,
+        "capIntervals": [
+          [
+            "horizontal",
+            1.5
+          ]
+        ],
+        "capBoundarySegments": 1455,
+        "activeView": "iso",
+        "cut": {
+          "enabled": true,
+          "axis": "Z",
+          "value": 1.5
+        },
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62.00019504869537,
+            -44.35085817173476,
+            -0.0008581717347709592
+          ],
+          "max": [
+            62.00019504869537,
+            44.35085817173476,
+            3.000858171734771
+          ],
+          "size": [
+            124.00039009739073,
+            88.70171634346951,
+            3.0017163434695417
+          ]
+        },
+        "meshSHA256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a",
+        "canvas": [
+          1270,
+          1030
+        ],
+        "glError": 0
+      },
+      "final": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 63,
+        "triangles": 16164,
+        "capTriangles": 0,
+        "capIntervals": [],
+        "capBoundarySegments": 0,
+        "activeView": "iso",
+        "cut": {
+          "enabled": false,
+          "axis": "Z",
+          "value": 1.51
+        },
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62.00019504869537,
+            -44.35085817173476,
+            -0.0008581717347709592
+          ],
+          "max": [
+            62.00019504869537,
+            44.35085817173476,
+            3.000858171734771
+          ],
+          "size": [
+            124.00039009739073,
+            88.70171634346951,
+            3.0017163434695417
+          ]
+        },
+        "meshSHA256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a",
+        "canvas": [
+          1270,
+          1030
+        ],
+        "glError": 0
+      },
+      "errors": [],
+      "console": [],
+      "requests": [
+        "file:///workspace/scratch/7cd691e75207/m30c_review_repo/deliverables/Rev_A4_D1/M30C_Rev_A4_D1_WebGL.html"
+      ]
+    },
+    "mobile": {
+      "final": {
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "renderCount": 4,
+        "triangles": 16164,
+        "capTriangles": 0,
+        "capIntervals": [],
+        "capBoundarySegments": 0,
+        "activeView": "custom",
+        "cut": {
+          "enabled": false,
+          "axis": "X",
+          "value": 0
+        },
+        "units": "mm",
+        "bounds": {
+          "min": [
+            -62.00019504869537,
+            -44.35085817173476,
+            -0.0008581717347709592
+          ],
+          "max": [
+            62.00019504869537,
+            44.35085817173476,
+            3.000858171734771
+          ],
+          "size": [
+            124.00039009739073,
+            88.70171634346951,
+            3.0017163434695417
+          ]
+        },
+        "meshSHA256": "855973fc3f7ae6fdcd9dd68f013827bf02974fd258cb4edd6cb43dcbdda7997a",
+        "canvas": [
+          780,
+          1080
+        ],
+        "glError": 0
+      },
+      "errors": [],
+      "requests": [
+        "file:///workspace/scratch/7cd691e75207/m30c_review_repo/deliverables/Rev_A4_D1/M30C_Rev_A4_D1_WebGL.html"
+      ]
+    }
+  },
+  "passed": 35
+}
