@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-14",
+  "audit_revision": "Audit 02",
+  "design_revision": "Rev A.5 / D1",
+  "baseline_commit": "7cc0be49b526862256cc803be74bb10cf35f9559",
+  "geometry_changed": false,
+  "physical_measurements_added": false,
+  "new_measurement_requests": false,
+  "measurement_workflow": "Continue existing data per user decision; no remeasurement task",
+  "conclusion": "No evidence requiring a nominal geometry change; actual STEP and delivery data consistent; provenance and documentation clarified.",
+  "source_counts": {
+    "manifest_entries": 16,
+    "user_images": 7,
+    "measurement_file_entries": 5,
+    "distinct_caliper_setups": 4
+  },
+  "fresh_checks": [
+    "Independent original-photo reading",
+    "User correction dimension-chain review",
+    "Independent STEP surface and boundary reimport",
+    "Artifact checksum and embedded-array comparison"
+  ],
+  "prior_checks_not_reexecuted": [
+    "Interactive WebGL browser controls",
+    "Mobile WebGL display",
+    "WebGL section classifier",
+    "glTF validator"
+  ],
+  "official_source_check": {
+    "url": "https://rsaudio.de/produkt/rs-neo-30c/",
+    "access_date": "2026-12-14",
+    "result": "The accessible product-page technical table did not state the audited 88.7, 76.0 or 82.5 mechanical dimensions; no claim that official dimensions independently confirm the project values."
+  },
+  "frozen_artifacts": [
+    {
+      "path": "deliverables/Rev_A5_D1/M30C_Adapter_Rev_A5_D1.stp",
+      "bytes": 145507,
+      "sha256": "67498f7850fddfed07b49319cfb25f6e290b248aee849fae883c00b351769cf4"
+    },
+    {
+      "path": "deliverables/Rev_A5_D1/M30C_Rev_A5_D1_Drawings.pdf",
+      "bytes": 245405,
+      "sha256": "c6ca785af7a612e5cf4dd25daad072823ac91690b46810e0a3700d2358f0d0e4"
+    },
+    {
+      "path": "deliverables/Rev_A5_D1/M30C_Rev_A5_D1_WebGL.html",
+      "bytes": 1236628,
+      "sha256": "ff5c1e5dfc75fa5a0a048920b4e25efe77c0990b0c131bf1db86009d68b5db53"
+    },
+    {
+      "path": "deliverables/Rev_A5_D1/M30C_Rev_A5_D1.glb",
+      "bytes": 494124,
+      "sha256": "cb45ac69f770f751a9c1a3c4a95d21ba9910d330b5108be8ceb453b174814e86"
+    },
+    {
+      "path": "deliverables/Rev_A5_D1/parameters.json",
+      "bytes": 6556,
+      "sha256": "ce0b67830d13b464700f2fb1f585856fba9ab9baae6c18be1ac29743e88b7c14"
+    },
+    {
+      "path": "deliverables/M30C_Rev_A5_D1_Package.zip",
+      "bytes": 2679685,
+      "sha256": "89913d7eb34ef026fe10c3f1b55b7028afd1aa174706e1343dc775a203125f7b"
+    }
+  ],
+  "raw_inputs_preserved": true,
+  "documents_updated": [
+    "README.md",
+    "AGENTS.md",
+    "materials/README.md",
+    "docs/reference-artifacts.md",
+    "docs/design.md",
+    "measurements/records/2026-12-12-preliminary.md"
+  ],
+  "check_details": [
+    "geometry_checks.json",
+    "trace_artifact_checks.json"
+  ],
+  "evidence_matrix_rows": 30,
+  "conditions": "0.2 mm scenarios are illustrative, not newly assigned tolerances; radial width and tangential extension are distinct."
+}

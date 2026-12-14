@@ -1,0 +1,175 @@
+{
+  "pdf": "/workspace/scratch/7cd691e75207/m30c_review_repo/docs/reviews/2026-12-14/M30C_Rev_A5_Source_Audit_2026-12-14.pdf",
+  "pages": 12,
+  "page_sizes_points": [
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ],
+    [
+      841.89,
+      595.276
+    ]
+  ],
+  "page_text_chars": [
+    956,
+    1207,
+    394,
+    385,
+    635,
+    826,
+    737,
+    841,
+    663,
+    633,
+    613,
+    1359
+  ],
+  "text_checks": {
+    "four_readings": true,
+    "current_dimensions": true,
+    "arc_slot_definition": true,
+    "hypothetical_examples": true,
+    "no_extra_measurements": true,
+    "distinct_photo_set": true,
+    "top_bottom_margin_scope": true,
+    "document_counts": true,
+    "float_storage_error": true,
+    "old_detail_scale_not_inherited": true
+  },
+  "replacement_character_count": 0,
+  "source_md_sha256": "8d1f2f4ba3f1d298f180293e4620155ff1fecedce1bae205b6f21a7c965db088",
+  "pdf_sha256": "1512a48b3b789c22035a520af18c7aeca5aad4093dd1677fcf617a62a62368da",
+  "pdf_bytes": 3782538,
+  "font_source": "M30C_CJK_FONT or --font; TrueType embedded by ReportLab",
+  "all_images_derived_from_preserved_sources": true,
+  "visual_review": "passed_all_12_layout_pages; compressed_photo_pages_03_04_rechecked; parent_checked_overview_pages_04_08",
+  "render_paths": [
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-01.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-02.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-03.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-04.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-05.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-06.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-07.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-08.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-09.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-10.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-11.png",
+    "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/page-12.png"
+  ],
+  "contact_sheet": "/workspace/scratch/7cd691e75207/m30c_review_repo/tmp/audit-20261214/pdf/contact_sheet.png",
+  "visual_findings": {
+    "chinese_glyphs": "readable; no missing-glyph boxes observed",
+    "clipping_or_overlap": "none observed",
+    "tables": "all cells contained and aligned",
+    "photo_crops": "marked observation only, not measurements",
+    "old_arc_detail_scale": "explicitly not inherited by this PDF page",
+    "footer_numbering": "01-12 consistent"
+  },
+  "text_unchanged_by_compression": true,
+  "compression": {
+    "photographs": "JPEG quality 94; subsampling 0; original pixel dimensions retained",
+    "scale_crops_and_cad_linework": "lossless FlateDecode",
+    "pdf_image_streams": "binary; ASCII85 disabled to avoid nonvisual encoding overhead",
+    "materials_source_bytes": "untouched"
+  },
+  "embedded_photo_page_image_filters": {
+    "3": [
+      [
+        1152,
+        1536,
+        "DCTDecode"
+      ],
+      [
+        1536,
+        1152,
+        "DCTDecode"
+      ],
+      [
+        426,
+        200,
+        "FlateDecode"
+      ],
+      [
+        660,
+        200,
+        "FlateDecode"
+      ]
+    ],
+    "4": [
+      [
+        1152,
+        1536,
+        "DCTDecode"
+      ],
+      [
+        1152,
+        1536,
+        "DCTDecode"
+      ],
+      [
+        565,
+        185,
+        "FlateDecode"
+      ],
+      [
+        562,
+        182,
+        "FlateDecode"
+      ]
+    ],
+    "5": [
+      [
+        1250,
+        552,
+        "FlateDecode"
+      ],
+      [
+        1610,
+        1528,
+        "DCTDecode"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,957 @@
+{
+  "date": "2026-12-14",
+  "method": "STEP reimport; actual BRep cylindrical axes/radii and face wires; independent algebra",
+  "source_step": "deliverables/Rev_A5_D1/M30C_Adapter_Rev_A5_D1.stp",
+  "source_step_sha256": "67498f7850fddfed07b49319cfb25f6e290b248aee849fae883c00b351769cf4",
+  "valid_solid": true,
+  "solid_count": 1,
+  "envelope_mm": {
+    "min": [
+      -62.0,
+      -44.34999999999998,
+      0.0
+    ],
+    "max": [
+      62.0,
+      44.34999999999998,
+      3.0
+    ],
+    "size": [
+      124.0,
+      88.69999999999996,
+      3.0
+    ]
+  },
+  "volume_mm3": 7490.00696019415,
+  "surface_counts": {
+    "CYLINDER": 25,
+    "PLANE": 10
+  },
+  "cylinders": [
+    {
+      "face_index": 1,
+      "radius_mm": 44.35,
+      "axis_location_mm": [
+        0.0,
+        -1.42108547152e-14,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 192.0142887435948
+    },
+    {
+      "face_index": 2,
+      "radius_mm": 10.0,
+      "axis_location_mm": [
+        52.0,
+        0.0,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 50.95256230361999
+    },
+    {
+      "face_index": 7,
+      "radius_mm": 10.0,
+      "axis_location_mm": [
+        -52.0,
+        0.0,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 50.95256230361999
+    },
+    {
+      "face_index": 8,
+      "radius_mm": 44.35,
+      "axis_location_mm": [
+        0.0,
+        1.42108547152e-14,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 192.0142887435948
+    },
+    {
+      "face_index": 10,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        -0.499987756441,
+        -41.24696973407,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 11,
+      "radius_mm": 39.750000000045,
+      "axis_location_mm": [
+        2.860073289312e-13,
+        4.503419859248e-11,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 2.890909090909473
+    },
+    {
+      "face_index": 12,
+      "radius_mm": 42.750000000159,
+      "axis_location_mm": [
+        -7.854827899223e-15,
+        1.585078734934e-10,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 3.1090909090904186
+    },
+    {
+      "face_index": 13,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        0.499987756441,
+        -41.24696973407,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 15,
+      "radius_mm": 3.5,
+      "axis_location_mm": [
+        53.0,
+        0.0,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 32.986722862695004
+    },
+    {
+      "face_index": 17,
+      "radius_mm": 3.5,
+      "axis_location_mm": [
+        51.0,
+        0.0,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 32.986722862695004
+    },
+    {
+      "face_index": 18,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        41.246969734071,
+        -0.499987756441,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 19,
+      "radius_mm": 39.749999999985,
+      "axis_location_mm": [
+        1.504218971604e-11,
+        2.931405118645e-13,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 2.890909090908687
+    },
+    {
+      "face_index": 20,
+      "radius_mm": 42.749999999965,
+      "axis_location_mm": [
+        3.533529024935e-11,
+        2.775557561563e-17,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 3.1090909090904346
+    },
+    {
+      "face_index": 21,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        41.246969734071,
+        0.499987756441,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 22,
+      "radius_mm": 38.25,
+      "axis_location_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 720.9955139989049
+    },
+    {
+      "face_index": 23,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        0.499987756441,
+        41.246969734071,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 24,
+      "radius_mm": 39.750000000045,
+      "axis_location_mm": [
+        -2.910033325421e-13,
+        -4.503419859248e-11,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 2.890909090909473
+    },
+    {
+      "face_index": 25,
+      "radius_mm": 42.749999999965,
+      "axis_location_mm": [
+        2.581268532253e-15,
+        3.534239567671e-11,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 3.1090909090904346
+    },
+    {
+      "face_index": 26,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        -0.499987756441,
+        41.246969734071,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 27,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        -41.24696973407,
+        0.499987756441,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 28,
+      "radius_mm": 39.750000000045,
+      "axis_location_mm": [
+        4.503419859248e-11,
+        -2.885469641001e-13,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 2.890909090909473
+    },
+    {
+      "face_index": 29,
+      "radius_mm": 42.749999999965,
+      "axis_location_mm": [
+        -3.534239567671e-11,
+        5.273559366969e-15,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 3.109090909090435
+    },
+    {
+      "face_index": 30,
+      "radius_mm": 1.5,
+      "axis_location_mm": [
+        -41.24696973407,
+        -0.499987756441,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 14.137166941154998
+    },
+    {
+      "face_index": 32,
+      "radius_mm": 4.0,
+      "axis_location_mm": [
+        -53.0,
+        4.440892098501e-16,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "area_mm2": 37.699111843080004
+    },
+    {
+      "face_index": 33,
+      "radius_mm": 4.0,
+      "axis_location_mm": [
+        -51.0,
+        -4.440892098501e-16,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "area_mm2": 37.699111843080004
+    }
+  ],
+  "horizontal_faces": [
+    {
+      "z_mm": 0.0,
+      "wire_count": 8,
+      "wires": [
+        {
+          "min": [
+            -62.0,
+            -44.34999999999998,
+            0.0
+          ],
+          "max": [
+            62.0,
+            44.34999999999998,
+            0.0
+          ],
+          "size": [
+            124.0,
+            88.69999999999996,
+            0.0
+          ],
+          "perimeter_mm": 318.1356414604535
+        },
+        {
+          "min": [
+            -1.999987756441,
+            -42.75000000000049,
+            0.0
+          ],
+          "max": [
+            1.999987756441,
+            -39.74696973407,
+            0.0
+          ],
+          "size": [
+            3.999975512882,
+            3.003030265930491,
+            0.0
+          ],
+          "perimeter_mm": 11.424777960769479
+        },
+        {
+          "min": [
+            47.5,
+            -3.5,
+            0.0
+          ],
+          "max": [
+            56.5,
+            3.5,
+            0.0
+          ],
+          "size": [
+            9.0,
+            7.0,
+            0.0
+          ],
+          "perimeter_mm": 25.99114857512855
+        },
+        {
+          "min": [
+            39.746969734071,
+            -1.999987756441,
+            0.0
+          ],
+          "max": [
+            42.750000000000334,
+            1.999987756441,
+            0.0
+          ],
+          "size": [
+            3.0030302659293326,
+            3.999975512882,
+            0.0
+          ],
+          "perimeter_mm": 11.42477796076972
+        },
+        {
+          "min": [
+            -38.25,
+            -38.25,
+            0.0
+          ],
+          "max": [
+            38.25,
+            38.25,
+            0.0
+          ],
+          "size": [
+            76.5,
+            76.5,
+            0.0
+          ],
+          "perimeter_mm": 240.33183799961918
+        },
+        {
+          "min": [
+            -1.999987756441,
+            39.746969734071,
+            0.0
+          ],
+          "max": [
+            1.999987756441,
+            42.75000000000034,
+            0.0
+          ],
+          "size": [
+            3.999975512882,
+            3.0030302659293397,
+            0.0
+          ],
+          "perimeter_mm": 11.424777960769653
+        },
+        {
+          "min": [
+            -42.75000000000034,
+            -1.999987756441,
+            0.0
+          ],
+          "max": [
+            -39.74696973407,
+            1.999987756441,
+            0.0
+          ],
+          "size": [
+            3.0030302659303416,
+            3.999975512882,
+            0.0
+          ],
+          "perimeter_mm": 11.424777960769688
+        },
+        {
+          "min": [
+            -57.0,
+            -4.000000000000001,
+            0.0
+          ],
+          "max": [
+            -47.0,
+            4.000000000000001,
+            0.0
+          ],
+          "size": [
+            10.0,
+            8.000000000000002,
+            0.0
+          ],
+          "perimeter_mm": 29.132741228718345
+        }
+      ]
+    },
+    {
+      "z_mm": 3.0,
+      "wire_count": 8,
+      "wires": [
+        {
+          "min": [
+            -62.0,
+            -44.34999999999998,
+            3.0
+          ],
+          "max": [
+            62.0,
+            44.34999999999998,
+            3.0
+          ],
+          "size": [
+            124.0,
+            88.69999999999996,
+            0.0
+          ],
+          "perimeter_mm": 318.1356414604535
+        },
+        {
+          "min": [
+            -1.999987756441,
+            -42.75000000000049,
+            3.0
+          ],
+          "max": [
+            1.999987756441,
+            -39.74696973407,
+            3.0
+          ],
+          "size": [
+            3.999975512882,
+            3.003030265930491,
+            0.0
+          ],
+          "perimeter_mm": 11.424777960769479
+        },
+        {
+          "min": [
+            47.5,
+            -3.5,
+            3.0
+          ],
+          "max": [
+            56.5,
+            3.5,
+            3.0
+          ],
+          "size": [
+            9.0,
+            7.0,
+            0.0
+          ],
+          "perimeter_mm": 25.99114857512855
+        },
+        {
+          "min": [
+            39.746969734071,
+            -1.999987756441,
+            3.0
+          ],
+          "max": [
+            42.750000000000334,
+            1.999987756441,
+            3.0
+          ],
+          "size": [
+            3.0030302659293326,
+            3.999975512882,
+            0.0
+          ],
+          "perimeter_mm": 11.42477796076972
+        },
+        {
+          "min": [
+            -38.25,
+            -38.25,
+            3.0
+          ],
+          "max": [
+            38.25,
+            38.25,
+            3.0
+          ],
+          "size": [
+            76.5,
+            76.5,
+            0.0
+          ],
+          "perimeter_mm": 240.33183799961918
+        },
+        {
+          "min": [
+            -1.999987756441,
+            39.746969734071,
+            3.0
+          ],
+          "max": [
+            1.999987756441,
+            42.75000000000034,
+            3.0
+          ],
+          "size": [
+            3.999975512882,
+            3.0030302659293397,
+            0.0
+          ],
+          "perimeter_mm": 11.424777960769651
+        },
+        {
+          "min": [
+            -42.75000000000034,
+            -1.999987756441,
+            3.0
+          ],
+          "max": [
+            -39.74696973407,
+            1.999987756441,
+            3.0
+          ],
+          "size": [
+            3.0030302659303416,
+            3.999975512882,
+            0.0
+          ],
+          "perimeter_mm": 11.424777960769688
+        },
+        {
+          "min": [
+            -57.0,
+            -4.000000000000001,
+            3.0
+          ],
+          "max": [
+            -47.0,
+            4.000000000000001,
+            3.0
+          ],
+          "size": [
+            10.0,
+            8.000000000000002,
+            0.0
+          ],
+          "perimeter_mm": 29.132741228718345
+        }
+      ]
+    }
+  ],
+  "arc_slots_from_STEP": {
+    "inner_radius_mm": 39.75000000003,
+    "outer_radius_mm": 42.7500000000135,
+    "width_mm": 2.999999999983501,
+    "end_radius_mm": 1.5,
+    "end_centers": [
+      {
+        "center_mm": [
+          -0.499987756441,
+          -41.24696973407
+        ],
+        "reconstructed_path_radius_mm": 41.249999999998515,
+        "nominal_angle_deg": 270.0,
+        "angle_offset_deg": -0.6944942971278297,
+        "reconstructed_arc_extension_mm": 0.49999999999966455
+      },
+      {
+        "center_mm": [
+          0.499987756441,
+          -41.24696973407
+        ],
+        "reconstructed_path_radius_mm": 41.249999999998515,
+        "nominal_angle_deg": 270.0,
+        "angle_offset_deg": 0.6944942971278297,
+        "reconstructed_arc_extension_mm": 0.49999999999966455
+      },
+      {
+        "center_mm": [
+          41.246969734071,
+          -0.499987756441
+        ],
+        "reconstructed_path_radius_mm": 41.24999999999952,
+        "nominal_angle_deg": 0.0,
+        "angle_offset_deg": -0.6944942971278111,
+        "reconstructed_arc_extension_mm": 0.4999999999996633
+      },
+      {
+        "center_mm": [
+          41.246969734071,
+          0.499987756441
+        ],
+        "reconstructed_path_radius_mm": 41.24999999999952,
+        "nominal_angle_deg": 0.0,
+        "angle_offset_deg": 0.6944942971278111,
+        "reconstructed_arc_extension_mm": 0.4999999999996633
+      },
+      {
+        "center_mm": [
+          0.499987756441,
+          41.246969734071
+        ],
+        "reconstructed_path_radius_mm": 41.24999999999952,
+        "nominal_angle_deg": 90.0,
+        "angle_offset_deg": -0.6944942971278042,
+        "reconstructed_arc_extension_mm": 0.4999999999996584
+      },
+      {
+        "center_mm": [
+          -0.499987756441,
+          41.246969734071
+        ],
+        "reconstructed_path_radius_mm": 41.24999999999952,
+        "nominal_angle_deg": 90.0,
+        "angle_offset_deg": 0.694494297127817,
+        "reconstructed_arc_extension_mm": 0.49999999999966754
+      },
+      {
+        "center_mm": [
+          -41.24696973407,
+          0.499987756441
+        ],
+        "reconstructed_path_radius_mm": 41.249999999998515,
+        "nominal_angle_deg": 180.0,
+        "angle_offset_deg": -0.694494297127817,
+        "reconstructed_arc_extension_mm": 0.4999999999996554
+      },
+      {
+        "center_mm": [
+          -41.24696973407,
+          -0.499987756441
+        ],
+        "reconstructed_path_radius_mm": 41.249999999998515,
+        "nominal_angle_deg": 180.0,
+        "angle_offset_deg": 0.694494297127817,
+        "reconstructed_arc_extension_mm": 0.4999999999996554
+      }
+    ]
+  },
+  "ear_slots_from_STEP": {
+    "A": {
+      "min": [
+        -57.0,
+        -4.000000000000001,
+        0.0
+      ],
+      "max": [
+        -47.0,
+        4.000000000000001,
+        0.0
+      ],
+      "size": [
+        10.0,
+        8.000000000000002,
+        0.0
+      ],
+      "perimeter_mm": 29.132741228718345
+    },
+    "B": {
+      "min": [
+        47.5,
+        -3.5,
+        0.0
+      ],
+      "max": [
+        56.5,
+        3.5,
+        0.0
+      ],
+      "size": [
+        9.0,
+        7.0,
+        0.0
+      ],
+      "perimeter_mm": 25.99114857512855
+    },
+    "center_span_mm": 104,
+    "A_end_ligament_mm": 5,
+    "B_end_ligament_mm": 5.5
+  },
+  "original_ear_data_closure": {
+    "formula": "6+8/2+104+7/2+6.5",
+    "calculated_mm": 124.0,
+    "reported_mm": 124,
+    "difference_mm": 0.0,
+    "interpretation": "Edge distances along the line connecting the two hole centers."
+  },
+  "arc_slot_fit_model": {
+    "assumptions": "Rigid circular shank, axis parallel Z, ideal dimensions; no tilt/head/assembly-stack claim.",
+    "path_radius_mm": 41.25,
+    "slot_width_mm": 3.0,
+    "half_centerline_arc_mm": 0.5,
+    "clearance_formula": "c=(3-d)/2, 0<=d<=3",
+    "interior_angle_formula": "For |delta_theta|<=0.5/R: distance=|rho-R|",
+    "endpoint_formula": "Otherwise distance=sqrt(rho^2+R^2-2*rho*R*cos(|delta_theta|-0.5/R))",
+    "fit_criterion": "distance to finite centerline arc <= c",
+    "illustrative_examples_not_actual_fastener_sizes": [
+      {
+        "illustrative_shank_diameter_mm": 2.5,
+        "radial_center_clearance_each_side_mm": 0.25,
+        "pure_angular_center_arc_limit_each_side_mm": 0.7500003826156001,
+        "pure_coaxial_PCD_error_limit_each_side_mm": 0.5
+      },
+      {
+        "illustrative_shank_diameter_mm": 2.8,
+        "radial_center_clearance_each_side_mm": 0.10000000000000009,
+        "pure_angular_center_arc_limit_each_side_mm": 0.6000000244873135,
+        "pure_coaxial_PCD_error_limit_each_side_mm": 0.20000000000000018
+      },
+      {
+        "illustrative_shank_diameter_mm": 2.9,
+        "radial_center_clearance_each_side_mm": 0.050000000000000044,
+        "pure_angular_center_arc_limit_each_side_mm": 0.5500000030609127,
+        "pure_coaxial_PCD_error_limit_each_side_mm": 0.10000000000000009
+      },
+      {
+        "illustrative_shank_diameter_mm": 3.0,
+        "radial_center_clearance_each_side_mm": 0.0,
+        "pure_angular_center_arc_limit_each_side_mm": 0.5,
+        "pure_coaxial_PCD_error_limit_each_side_mm": 0.0
+      }
+    ],
+    "PCD_0_2_mm_example": {
+      "diameter_error_mm": 0.2,
+      "radial_center_error_mm": 0.1,
+      "ideal_max_shank_diameter_mm_for_width_3": 2.8
+    },
+    "single_radial_position_0_2_mm_example": {
+      "radial_center_error_mm": 0.2,
+      "ideal_max_shank_diameter_mm_for_width_3": 2.6
+    }
+  },
+  "conditional_opening_clearance": {
+    "assumptions": "76.0 is only a hypothetical same-height circular keepout diameter; not established by the photo.",
+    "formula": "g_min=(D_open-D_target)/2-e; for D_open=76.5+eps_o and D_target=76.0+eps_t: g_min=0.25+(eps_o-eps_t)/2-e",
+    "examples": [
+      {
+        "opening_mm": 76.5,
+        "target_mm": 76.0,
+        "before_eccentricity_mm": 0.25
+      },
+      {
+        "opening_mm": 76.5,
+        "target_mm": 76.2,
+        "before_eccentricity_mm": 0.15
+      },
+      {
+        "opening_mm": 76.3,
+        "target_mm": 76.2,
+        "before_eccentricity_mm": 0.05
+      }
+    ],
+    "note": "These are conditional arithmetic examples, not assigned manufacturing tolerances or newly measured bounds."
+  },
+  "nominal_ligaments_mm": {
+    "all_speaker_slots_to_central_opening_radial": 1.5,
+    "top_bottom_speaker_slots_to_central_outer_arc_radial": 1.6000000000000014,
+    "scope": "The 1.60 value applies to upper/lower slots near the central exterior arc; lateral ear-side exterior is different."
+  },
+  "outer_footprint": {
+    "body_reference_diameter_mm": 88.7,
+    "overall_size_mm": [
+      124,
+      88.7
+    ],
+    "ear_tip_radius_mm": 10,
+    "tip_radius_status": "design construction, not a measured OEM curvature",
+    "tangent_points_mm": {
+      "P": [
+        29.29658653846154,
+        33.296133667355946
+      ],
+      "Q": [
+        58.60576923076923,
+        7.507583690497395
+      ]
+    },
+    "upper_shoulder_formula": "y=(44.35-a*abs(x))/b, a=(44.35-10)/52, b=sqrt(1-a^2)",
+    "circle_comparison_examples": [
+      {
+        "x_mm": 35.0,
+        "shoulder_y_mm": 28.277816894907197,
+        "central_circle_y_mm": 27.23825434935213,
+        "additional_y_footprint_mm": 1.0395625455550679
+      },
+      {
+        "x_mm": 40.0,
+        "shoulder_y_mm": 23.878419230429355,
+        "central_circle_y_mm": 19.155221220335726,
+        "additional_y_footprint_mm": 4.723198010093629
+      },
+      {
+        "x_mm": 44.35,
+        "shoulder_y_mm": 20.050943262333636,
+        "central_circle_y_mm": 0.0,
+        "additional_y_footprint_mm": 20.050943262333636
+      }
+    ]
+  }
+}

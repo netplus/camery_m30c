@@ -1,6 +1,6 @@
 # 九代凯美瑞 M30C 双耳转接圈
 
-**项目状态：工作版交付（WORKING_DESIGN_DELIVERY）｜Rev A.5｜2026-12-13**
+**项目状态：工作版交付（WORKING_DESIGN_DELIVERY）｜Rev A.5｜2026-12-14 原始素材复核**
 
 **最终目标：** 设计一套适配九代凯美瑞原仪表台安装位与 RS Audio Neo M30C 的转接圈，形成经过实物验证、能够交付 CNC 加工的完整图纸和三维模型。
 
@@ -35,6 +35,17 @@
 新增余量作用于周向对孔；径向配合仍由3 mm槽宽和螺杆直径决定。PDF、解析STEP及同源WebGL/GLB保持一致。本轮沿用现有测量，不再补测。
 
 历史文件继续保留：[A.4 / D1材料](deliverables/Rev_A4_D1/README.md)、[A.4完整3D包](deliverables/Rev_A4_3D/README.md)。
+
+## 2026-12-14 原始素材深度复核（Audit 02）
+
+已独立复看原始照片、核对用户历次更正、重新读取交付STP的实际曲面，并比对当前PDF、WebGL、GLB及ZIP。未发现需要改动A.5名义几何的证据；原始素材和A.5冻结交付均保留原字节。
+
+- [图文复核PDF](docs/reviews/2026-12-14/M30C_Rev_A5_Source_Audit_2026-12-14.pdf)
+- [完整复核正文与来源](docs/reviews/2026-12-14/source_audit.md)
+- [尺寸证据映射CSV](docs/reviews/2026-12-14/evidence_matrix.csv)
+- [独立STEP检查](docs/reviews/2026-12-14/geometry_checks.json)、[文件一致性检查](docs/reviews/2026-12-14/trace_artifact_checks.json)
+
+约74.7、88.7、82.5、76.0的照片估读未被本次复核推翻；76.5内径和两轴均取82.5仍是工作输入，不能升格为独立实测。两份外径图片来自同一拍摄画面；原车尺寸链6+4+104+3.5+6.5=124闭合。四个弧槽沿R41.25每侧0.5、宽3的实体落实正确，主要增加周向余量。本轮仅修正陈旧文档状态及说明，不安排补测，不新增通用±0.2加工公差。
 
 ## 工作入口
 

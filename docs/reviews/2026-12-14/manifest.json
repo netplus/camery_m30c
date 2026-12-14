@@ -1,0 +1,95 @@
+{
+  "audit": "Audit 02",
+  "date": "2026-12-14",
+  "design_revision": "Rev A.5 / D1",
+  "baseline_commit": "7cc0be49b526862256cc803be74bb10cf35f9559",
+  "geometry_changed": false,
+  "note": "This manifest describes the audit and updated documentation; it does not replace the frozen A.5 delivery manifest. It excludes itself.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 4064,
+      "sha256": "786fce172e280eacbaa784b7092f7c345e121b4422b6f4ca5938bc72d79907da"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9815,
+      "sha256": "b30c381a46557ad63a89c406f929e615d9a883123e5404227768c01c2641734e"
+    },
+    {
+      "path": "materials/README.md",
+      "bytes": 1787,
+      "sha256": "3f85b2c6c575b3bc7d9cad776c91ecb6dd03a569e5059f667ea274d01c741e49"
+    },
+    {
+      "path": "docs/reference-artifacts.md",
+      "bytes": 3939,
+      "sha256": "597f55a809c956cc5e5fd1608747b5308236e478af7aa0feff9aac23af31f537"
+    },
+    {
+      "path": "docs/design.md",
+      "bytes": 11510,
+      "sha256": "17a0889438bbdbde372720eae86e07b46803fe139b7ae35d476de9c4826a5253"
+    },
+    {
+      "path": "measurements/records/2026-12-12-preliminary.md",
+      "bytes": 6872,
+      "sha256": "5c83b46dee98a0e184a68943859279cf90c6a7cf2ae413934b887449c38f9294"
+    },
+    {
+      "path": "tools/audit_source_geometry_20261214.py",
+      "bytes": 8359,
+      "sha256": "53fdc2ccabdd11ed567a45dabc0ae6f482da43e941d9c5c2e5ef6b4d944a316f"
+    },
+    {
+      "path": "tools/audit_source_artifacts_20261214.py",
+      "bytes": 15736,
+      "sha256": "dc8ff6f9c424515c274f6b97f1a6d89105d525e403c54faafafdb711446c5648"
+    },
+    {
+      "path": "tools/build_source_audit_pdf_20261214.py",
+      "bytes": 25353,
+      "sha256": "ea7019da7972147c45e0c89a388163d57ce86ca7be62d798632160717857be7f"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/M30C_Rev_A5_Source_Audit_2026-12-14.pdf",
+      "bytes": 3782538,
+      "sha256": "1512a48b3b789c22035a520af18c7aeca5aad4093dd1677fcf617a62a62368da"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/README.md",
+      "bytes": 2391,
+      "sha256": "e14d038111498afda32df3f383995ee338aa32ebfec10bfc769f2b99dafd6e72"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/audit_summary.json",
+      "bytes": 2964,
+      "sha256": "bc5950c0748e6b74d6ce6a441c6cc34f3e861d2b9ffdd7fd5427cd03748246fc"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/evidence_matrix.csv",
+      "bytes": 4697,
+      "sha256": "07067e6ff505d3ba2f7552ccf38b66e30bedb9d15bac71603fa771b9f379b132"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/geometry_checks.json",
+      "bytes": 21126,
+      "sha256": "c1fb0d5423ce569cafb95be8ae70325d8eaaed970a3584d7748fdb18b100d196"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/pdf_validation.json",
+      "bytes": 4338,
+      "sha256": "d7f090a201cc2b59c8663403277aeb7660ec3e9becb08364d7b15140dde0d6eb"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/source_audit.md",
+      "bytes": 17352,
+      "sha256": "8d1f2f4ba3f1d298f180293e4620155ff1fecedce1bae205b6f21a7c965db088"
+    },
+    {
+      "path": "docs/reviews/2026-12-14/trace_artifact_checks.json",
+      "bytes": 33044,
+      "sha256": "9691091bb0beae7d321f91afa08e902035b9dadbfcccb96291fd610d43969ca3"
+    }
+  ]
+}
